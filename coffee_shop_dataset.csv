@@ -1,0 +1,1001 @@
+Order_ID,Coffee_Type,Size,Payment_Method,Branch,Employee_Role,Customer_Type,Quantity,Price,Total_Sales,Order_Date,Delivery_Date
+ORD-10000,Cappuccino,Medium,GCash,Pasig,Cashier,Tourist,4,234.16,912.95,2025-08-01,2025-08-06
+ORD-10001,Mocha,Large,GCash,Pasig,Manager,Tourist,6,225.09,787.0,2025-07-04,2025-07-08
+ORD-10002,Americano,Medium,Credit Card,Manila,Server,Office Worker,2,190.43,352.02,2024-12-10,2024-12-14
+ORD-10003,Cold Brew,Large,Cash,Pasig,Barista,Regular,2,132.0,1044.56,2025-12-26,2025-12-29
+ORD-10004,Espresso,Medium,Maya,Manila,Barista,Student,7,93.79,2012.76,2024-08-24,2024-08-25
+ORD-10005,Macchiato,Large,Cash,Taguig,Cashier,Office Worker,6,149.85,2090.15,2025-12-31,2026-01-02
+ORD-10006,Espresso,Medium,Cash,Manila,Server,Student,1,298.2,2307.75,2025-05-06,2025-05-06
+ORD-10007,Macchiato,Large,Cash,Pasig,Manager,Student,9,206.18,1412.43,2024-12-16,2024-12-18
+ORD-10008,Latte,Small,GCash,Makati,Server,Tourist,9,276.19,162.91,2025-05-12,2025-05-16
+ORD-10009,Cold Brew,Large,Credit Card,Taguig,Manager,Office Worker,9,235.95,2001.63,2025-08-27,2025-08-27
+ORD-10010,Cappuccino,Small,Credit Card,Taguig,Server,Student,6,170.61,1170.57,2024-07-27,2024-07-27
+ORD-10011,Mocha,Medium,Maya,Taguig,Barista,Regular,2,161.47,1584.4,2025-04-26,2025-05-01
+ORD-10012,Espresso,Medium,Maya,Taguig,Manager,Regular,9,288.17,861.51,2024-09-13,2024-09-16
+ORD-10013,Mocha,Large,Credit Card,Taguig,Barista,Student,9,132.62,2090.86,2024-05-06,2024-05-11
+ORD-10014,Latte,Small,Maya,Taguig,Barista,Student,2,245.95,2447.06,2024-05-23,2024-05-24
+ORD-10015,Mocha,Small,Cash,Manila,Manager,Student,3,140.26,1107.81,2025-02-13,2025-02-13
+ORD-10016,Cappuccino,Medium,Maya,Pasig,Manager,Tourist,5,292.91,950.69,2025-08-26,2025-08-27
+ORD-10017,Cappuccino,Small,Cash,Taguig,Cashier,Tourist,9,215.49,1408.12,2025-04-02,2025-04-05
+ORD-10018,Espresso,Small,Maya,Pasig,Manager,Student,5,299.2,475.56,2025-12-29,2025-12-31
+ORD-10019,Espresso,Small,Cash,Quezon City,Cashier,Student,1,289.76,2307.64,2024-05-17,2024-05-18
+ORD-10020,Espresso,Large,Cash,Makati,Server,Student,4,299.03,2709.6,2024-12-22,2024-12-26
+ORD-10021,Latte,Small,Credit Card,Taguig,Server,Regular,6,264.51,1504.87,2025-10-28,2025-10-29
+ORD-10022,Americano,Medium,Maya,Makati,Cashier,Student,10,296.02,894.5,2025-04-29,2025-05-02
+ORD-10023,Espresso,Large,Cash,Quezon City,Cashier,Office Worker,10,189.18,2898.04,2024-09-25,2024-09-28
+ORD-10024,Cold Brew,Medium,GCash,Quezon City,Manager,Student,4,114.17,1638.52,2025-04-17,2025-04-19
+ORD-10025,Cappuccino,Large,Cash,Pasig,Manager,Student,6,265.45,2190.78,2025-10-16,2025-10-18
+ORD-10026,Macchiato,Medium,GCash,Taguig,Barista,Regular,9,202.95,2644.14,2024-06-19,2024-06-20
+ORD-10027,Macchiato,Large,GCash,Manila,Server,Regular,7,263.15,497.84,2025-07-08,2025-07-10
+ORD-10028,Americano,Large,Credit Card,Makati,Server,Tourist,3,134.75,563.5,2024-09-15,2024-09-17
+ORD-10029,Macchiato,Small,Cash,Manila,Cashier,Student,7,247.38,171.64,2024-06-13,2024-06-15
+ORD-10030,Cappuccino,Medium,Credit Card,Quezon City,Manager,Regular,6,233.2,253.17,2025-09-06,2025-09-11
+ORD-10031,Americano,Large,GCash,Quezon City,Barista,Office Worker,4,235.32,1134.17,2025-12-05,2025-12-05
+ORD-10032,Macchiato,Small,GCash,Pasig,Server,Office Worker,4,271.16,1743.05,2025-05-31,2025-06-02
+ORD-10033,Cappuccino,Medium,GCash,Manila,Manager,Regular,9,263.77,809.72,2025-05-04,2025-05-05
+ORD-10034,Macchiato,Large,GCash,Manila,Manager,Tourist,1,280.09,2984.17,2026-01-06,2026-01-11
+ORD-10035,Latte,Large,GCash,Manila,Barista,Tourist,1,288.71,1957.99,2024-12-18,2024-12-20
+ORD-10036,Espresso,Small,GCash,Makati,Manager,Office Worker,4,249.54,2175.45,2026-02-18,2026-02-20
+ORD-10037,Americano,Small,Credit Card,Makati,Barista,Student,8,152.49,317.46,2025-01-16,2025-01-20
+ORD-10038,Mocha,Medium,GCash,Taguig,Server,Regular,9,194.31,179.27,2026-01-24,2026-01-25
+ORD-10039,Americano,Small,Maya,Manila,Cashier,Tourist,7,211.24,2178.86,2024-11-30,2024-12-02
+ORD-10040,Mocha,Medium,Maya,Quezon City,Manager,Office Worker,1,200.78,2311.63,2025-08-15,2025-08-19
+ORD-10041,Cold Brew,Large,GCash,Quezon City,Manager,Tourist,2,186.07,1812.41,2025-04-06,2025-04-10
+ORD-10042,Macchiato,Medium,GCash,Pasig,Manager,Regular,3,291.87,125.79,2025-09-18,2025-09-22
+ORD-10043,Macchiato,Medium,Cash,Pasig,Server,Regular,4,100.0,2032.05,2026-01-02,2026-01-06
+ORD-10044,Macchiato,Large,Maya,Taguig,Barista,Office Worker,10,153.71,2908.88,2024-12-02,2024-12-02
+ORD-10045,Cold Brew,Large,Maya,Pasig,Cashier,Student,3,205.77,1230.04,2026-05-02,2026-05-03
+ORD-10046,Cappuccino,Medium,Maya,Makati,Barista,Tourist,5,136.79,2485.07,2026-01-31,2026-02-04
+ORD-10047,Mocha,Small,Credit Card,Manila,Barista,Student,1,139.33,183.65,2025-01-02,2025-01-05
+ORD-10048,Cappuccino,Large,GCash,Pasig,Cashier,Student,2,280.88,2964.09,2025-03-12,2025-03-15
+ORD-10049,Espresso,Large,Cash,Manila,Server,Tourist,10,204.2,952.37,2024-09-30,2024-09-30
+ORD-10050,Cold Brew,Large,GCash,Makati,Manager,Tourist,4,176.1,288.92,2025-01-19,2025-01-23
+ORD-10051,Americano,Medium,GCash,Manila,Cashier,Tourist,6,231.23,508.18,2024-11-01,2024-11-03
+ORD-10052,Espresso,Large,Maya,Pasig,Cashier,Tourist,8,142.59,740.43,2024-12-11,2024-12-13
+ORD-10053,Macchiato,Large,Maya,Pasig,Barista,Office Worker,6,110.29,2476.48,2025-02-28,2025-03-04
+ORD-10054,Cold Brew,Large,Credit Card,Taguig,Barista,Tourist,8,161.35,183.87,2026-02-16,2026-02-19
+ORD-10055,Espresso,Large,Credit Card,Pasig,Server,Office Worker,4,237.04,2264.67,2025-08-30,2025-08-30
+ORD-10056,Cold Brew,Small,GCash,Manila,Cashier,Tourist,6,155.22,2201.67,2024-12-29,2025-01-03
+ORD-10057,Cold Brew,Medium,Cash,Pasig,Manager,Student,1,131.39,2704.13,2026-02-04,2026-02-04
+ORD-10058,Cold Brew,Small,Maya,Taguig,Server,Office Worker,6,271.07,576.64,2025-12-25,2025-12-27
+ORD-10059,Macchiato,Large,Maya,Manila,Server,Tourist,3,211.53,1348.53,2026-01-25,2026-01-25
+ORD-10060,Americano,Small,Maya,Makati,Manager,Tourist,8,97.13,188.75,2025-06-11,2025-06-16
+ORD-10061,Espresso,Small,GCash,Quezon City,Server,Office Worker,5,254.59,2890.28,2025-01-25,2025-01-26
+ORD-10062,Mocha,Small,Credit Card,Pasig,Barista,Tourist,8,270.89,1571.91,2026-05-04,2026-05-08
+ORD-10063,Espresso,Small,GCash,Makati,Barista,Office Worker,2,249.2,279.5,2025-10-27,2025-10-31
+ORD-10064,Macchiato,Small,GCash,Pasig,Barista,Tourist,1,141.15,466.31,2026-04-20,2026-04-23
+ORD-10065,Cold Brew,Large,Credit Card,Manila,Manager,Regular,2,168.26,565.08,2025-05-03,2025-05-03
+ORD-10066,Espresso,Small,Cash,Taguig,Barista,Tourist,1,94.23,2913.07,2025-05-23,2025-05-24
+ORD-10067,Cappuccino,Small,Maya,Manila,Cashier,Tourist,3,153.52,1230.18,2025-12-28,2026-01-02
+ORD-10068,Espresso,Medium,Credit Card,Makati,Cashier,Student,4,279.49,2098.65,2024-11-18,2024-11-18
+ORD-10069,Cappuccino,Medium,GCash,Pasig,Manager,Office Worker,5,168.72,557.02,2025-09-06,2025-09-10
+ORD-10070,Latte,Small,Maya,Pasig,Barista,Office Worker,4,160.95,2225.4,2024-05-08,2024-05-10
+ORD-10071,Macchiato,Medium,Credit Card,Taguig,Barista,Student,6,129.15,2246.1,2025-09-22,2025-09-27
+ORD-10072,Macchiato,Small,Maya,Manila,Manager,Student,2,173.28,1515.0,2025-11-05,2025-11-07
+ORD-10073,Mocha,Medium,Credit Card,Quezon City,Manager,Regular,8,111.32,1927.28,2025-05-09,2025-05-09
+ORD-10074,Americano,Small,Maya,Makati,Cashier,Student,7,128.34,2526.99,2025-08-19,2025-08-19
+ORD-10075,Americano,Large,GCash,Taguig,Manager,Office Worker,8,98.83,1211.02,2026-04-05,2026-04-06
+ORD-10076,Espresso,Medium,GCash,Pasig,Barista,Office Worker,2,274.89,1913.43,2024-07-18,2024-07-22
+ORD-10077,Mocha,Large,GCash,Manila,Cashier,Tourist,5,209.56,2647.14,2024-07-14,2024-07-19
+ORD-10078,Americano,Small,GCash,Pasig,Server,Regular,8,225.88,1908.77,2025-09-01,2025-09-06
+ORD-10079,Cappuccino,Small,Cash,Taguig,Server,Tourist,2,102.92,2898.87,2025-06-05,2025-06-08
+ORD-10080,Americano,Medium,GCash,Makati,Server,Regular,2,105.22,1141.26,2024-05-18,2024-05-21
+ORD-10081,Espresso,Medium,Cash,Taguig,Server,Regular,1,283.57,2263.46,2024-07-28,2024-07-29
+ORD-10082,Macchiato,Small,Maya,Pasig,Manager,Office Worker,3,132.36,2457.15,2026-03-19,2026-03-24
+ORD-10083,Americano,Medium,Cash,Quezon City,Cashier,Regular,5,86.47,2089.61,2025-10-21,2025-10-22
+ORD-10084,Espresso,Medium,Maya,Pasig,Manager,Student,9,299.18,105.12,2026-01-14,2026-01-17
+ORD-10085,Mocha,Medium,Cash,Quezon City,Barista,Student,8,109.56,2217.41,2024-11-13,2024-11-13
+ORD-10086,Espresso,Large,Cash,Manila,Manager,Tourist,2,212.39,951.57,2024-08-05,2024-08-10
+ORD-10087,Cappuccino,Large,Credit Card,Quezon City,Manager,Office Worker,8,235.02,1878.58,2025-10-13,2025-10-17
+ORD-10088,Mocha,Small,GCash,Taguig,Manager,Office Worker,1,123.3,1127.46,2026-04-19,2026-04-20
+ORD-10089,Latte,Large,Maya,Quezon City,Barista,Office Worker,8,266.23,350.66,2026-02-15,2026-02-18
+ORD-10090,Latte,Small,GCash,Quezon City,Cashier,Office Worker,8,231.17,1790.18,2025-04-03,2025-04-06
+ORD-10091,Cappuccino,Small,Maya,Pasig,Cashier,Regular,9,120.69,990.96,2025-06-21,2025-06-24
+ORD-10092,Mocha,Small,Cash,Quezon City,Barista,Tourist,4,246.78,1819.9,2025-12-01,2025-12-03
+ORD-10093,Mocha,Large,Cash,Pasig,Manager,Student,2,240.25,450.5,2025-03-06,2025-03-11
+ORD-10094,Mocha,Large,GCash,Taguig,Cashier,Office Worker,5,237.42,238.72,2025-08-29,2025-09-01
+ORD-10095,Macchiato,Large,GCash,Makati,Server,Office Worker,9,118.47,1350.73,2025-02-06,2025-02-06
+ORD-10096,Americano,Small,Cash,Manila,Cashier,Office Worker,5,163.87,345.38,2025-10-01,2025-10-03
+ORD-10097,Cold Brew,Large,GCash,Makati,Server,Student,10,109.63,1873.86,2025-05-21,2025-05-26
+ORD-10098,Espresso,Small,Cash,Quezon City,Barista,Tourist,1,253.85,848.65,2026-03-22,2026-03-23
+ORD-10099,Cold Brew,Medium,Cash,Quezon City,Barista,Office Worker,8,111.94,839.92,2024-07-11,2024-07-16
+ORD-10100,Cappuccino,Small,Credit Card,Quezon City,Cashier,Regular,6,254.47,2524.37,2025-02-06,2025-02-08
+ORD-10101,Cold Brew,Medium,Cash,Pasig,Cashier,Student,7,155.84,1595.04,2026-03-16,2026-03-18
+ORD-10102,Cappuccino,Large,Maya,Quezon City,Manager,Regular,9,106.56,2117.45,2025-09-18,2025-09-20
+ORD-10103,Americano,Medium,Credit Card,Pasig,Cashier,Student,1,198.05,1125.62,2024-08-24,2024-08-27
+ORD-10104,Espresso,Small,Maya,Makati,Server,Tourist,10,250.78,1283.22,2025-09-30,2025-10-05
+ORD-10105,Cold Brew,Small,GCash,Pasig,Manager,Regular,10,119.57,1343.36,2026-01-04,2026-01-05
+ORD-10106,Mocha,Medium,Maya,Makati,Manager,Tourist,3,155.79,2545.66,2024-09-19,2024-09-21
+ORD-10107,Cappuccino,Small,Maya,Taguig,Server,Office Worker,4,284.77,716.12,2025-08-23,2025-08-25
+ORD-10108,Espresso,Large,Maya,Pasig,Manager,Tourist,9,163.03,1058.38,2025-05-20,2025-05-23
+ORD-10109,Cappuccino,Small,Maya,Pasig,Barista,Regular,1,120.57,2236.9,2025-05-22,2025-05-24
+ORD-10110,Mocha,Small,Maya,Quezon City,Cashier,Office Worker,9,102.95,223.76,2026-02-02,2026-02-03
+ORD-10111,Mocha,Large,GCash,Makati,Cashier,Student,8,96.52,222.22,2024-12-12,2024-12-13
+ORD-10112,Cold Brew,Large,Maya,Manila,Server,Student,6,196.69,1927.28,2025-10-04,2025-10-07
+ORD-10113,Cappuccino,Medium,Maya,Manila,Manager,Student,2,279.81,2436.17,2025-07-09,2025-07-11
+ORD-10114,Cappuccino,Medium,GCash,Manila,Cashier,Regular,5,87.69,2326.99,2025-12-15,2025-12-15
+ORD-10115,Americano,Medium,Maya,Makati,Barista,Office Worker,6,268.74,2099.31,2025-09-25,2025-09-25
+ORD-10116,Mocha,Medium,Credit Card,Pasig,Cashier,Student,4,108.2,1238.03,2024-08-03,2024-08-03
+ORD-10117,Macchiato,Large,Cash,Pasig,Cashier,Tourist,9,82.59,1993.74,2024-11-29,2024-12-01
+ORD-10118,Macchiato,Large,GCash,Taguig,Cashier,Student,1,205.54,1889.11,2024-07-15,2024-07-19
+ORD-10119,Espresso,Medium,GCash,Pasig,Cashier,Office Worker,6,241.17,1215.14,2025-04-14,2025-04-17
+ORD-10120,Macchiato,Small,Maya,Quezon City,Server,Regular,2,99.14,2109.09,2025-04-01,2025-04-01
+ORD-10121,Cappuccino,Small,Credit Card,Taguig,Barista,Student,8,173.1,785.21,2025-01-10,2025-01-10
+ORD-10122,Macchiato,Large,Cash,Taguig,Server,Student,2,214.3,1498.09,2025-11-07,2025-11-10
+ORD-10123,Mocha,Small,Maya,Quezon City,Manager,Office Worker,3,152.09,2828.83,2024-09-27,2024-10-01
+ORD-10124,Mocha,Small,GCash,Manila,Server,Office Worker,9,230.74,1315.91,2026-02-11,2026-02-13
+ORD-10125,Americano,Medium,Maya,Makati,Server,Student,3,199.94,174.48,2024-12-30,2025-01-02
+ORD-10126,Espresso,Small,Cash,Quezon City,Cashier,Student,4,137.14,1835.22,2025-08-10,2025-08-11
+ORD-10127,Mocha,Small,GCash,Makati,Cashier,Student,7,151.59,2448.74,2025-07-23,2025-07-23
+ORD-10128,Espresso,Small,Maya,Quezon City,Barista,Tourist,7,162.11,2201.97,2024-08-04,2024-08-07
+ORD-10129,Espresso,Medium,Cash,Quezon City,Server,Office Worker,1,121.76,894.38,2026-05-02,2026-05-07
+ORD-10130,Espresso,Small,Cash,Makati,Manager,Office Worker,1,229.59,343.5,2026-04-04,2026-04-06
+ORD-10131,Cold Brew,Large,Credit Card,Makati,Manager,Office Worker,6,116.65,974.13,2025-05-07,2025-05-09
+ORD-10132,Cappuccino,Large,Cash,Quezon City,Barista,Regular,3,153.95,561.95,2024-08-26,2024-08-27
+ORD-10133,Espresso,Medium,GCash,Pasig,Barista,Office Worker,6,185.02,2486.28,2026-04-04,2026-04-07
+ORD-10134,Espresso,Medium,GCash,Pasig,Manager,Tourist,2,86.61,1980.14,2024-09-18,2024-09-22
+ORD-10135,Latte,Large,GCash,Taguig,Barista,Office Worker,10,221.51,1808.92,2026-01-13,2026-01-17
+ORD-10136,Cappuccino,Small,Maya,Pasig,Manager,Office Worker,6,228.13,1495.44,2025-06-15,2025-06-17
+ORD-10137,Cappuccino,Large,Maya,Manila,Barista,Tourist,10,251.71,2380.5,2025-06-05,2025-06-06
+ORD-10138,Mocha,Medium,Credit Card,Makati,Server,Student,8,205.41,1687.91,2026-03-17,2026-03-22
+ORD-10139,Espresso,Small,Maya,Pasig,Barista,Student,5,137.8,671.37,2025-08-05,2025-08-06
+ORD-10140,Cold Brew,Medium,GCash,Manila,Cashier,Student,6,104.46,547.1,2024-05-09,2024-05-14
+ORD-10141,Cold Brew,Medium,Cash,Pasig,Barista,Office Worker,6,260.54,1965.12,2025-06-18,2025-06-21
+ORD-10142,Latte,Medium,Maya,Pasig,Barista,Student,10,153.59,1153.08,2026-02-24,2026-03-01
+ORD-10143,Mocha,Medium,Credit Card,Makati,Barista,Student,9,90.26,1979.25,2025-03-09,2025-03-11
+ORD-10144,Macchiato,Large,Credit Card,Quezon City,Barista,Student,4,125.36,829.03,2025-10-24,2025-10-29
+ORD-10145,Macchiato,Medium,Cash,Manila,Manager,Office Worker,2,111.46,2208.21,2025-03-19,2025-03-19
+ORD-10146,Cold Brew,Medium,Credit Card,Makati,Server,Regular,5,93.03,1397.97,2025-01-09,2025-01-14
+ORD-10147,Latte,Large,Credit Card,Makati,Barista,Student,2,124.07,1458.78,2026-02-23,2026-02-28
+ORD-10148,Espresso,Large,Maya,Quezon City,Cashier,Regular,4,166.25,1082.66,2024-11-29,2024-11-30
+ORD-10149,Espresso,Large,GCash,Quezon City,Server,Student,6,263.0,584.29,2025-10-02,2025-10-06
+ORD-10150,Cold Brew,Small,Cash,Manila,Manager,Regular,9,294.27,2213.7,2024-05-27,2024-05-28
+ORD-10151,Cold Brew,Small,Maya,Quezon City,Server,Student,2,170.72,2910.15,2025-12-29,2025-12-31
+ORD-10152,Americano,Medium,Cash,Pasig,Manager,Office Worker,10,146.71,212.43,2025-11-08,2025-11-08
+ORD-10153,Mocha,Large,GCash,Manila,Cashier,Student,5,290.6,2572.29,2025-11-10,2025-11-13
+ORD-10154,Latte,Large,Credit Card,Manila,Manager,Office Worker,9,124.72,113.63,2024-10-22,2024-10-22
+ORD-10155,Latte,Large,Cash,Quezon City,Server,Student,2,268.84,1074.96,2024-12-22,2024-12-27
+ORD-10156,Espresso,Medium,Credit Card,Manila,Cashier,Office Worker,3,94.98,2341.78,2025-02-15,2025-02-15
+ORD-10157,Latte,Medium,Cash,Quezon City,Server,Student,3,141.84,2060.09,2026-02-12,2026-02-17
+ORD-10158,Mocha,Medium,Maya,Pasig,Server,Tourist,6,253.81,2518.3,2025-02-23,2025-02-25
+ORD-10159,Mocha,Large,Cash,Makati,Barista,Student,8,134.22,924.62,2025-02-06,2025-02-10
+ORD-10160,Cold Brew,Medium,GCash,Makati,Server,Office Worker,1,275.18,1497.56,2025-05-27,2025-05-31
+ORD-10161,Cappuccino,Medium,Credit Card,Manila,Server,Office Worker,9,244.19,191.97,2024-12-04,2024-12-07
+ORD-10162,Mocha,Medium,Credit Card,Pasig,Barista,Office Worker,3,118.83,437.1,2025-07-29,2025-08-02
+ORD-10163,Mocha,Small,GCash,Taguig,Cashier,Tourist,7,228.51,1047.79,2026-01-10,2026-01-14
+ORD-10164,Americano,Small,Cash,Taguig,Manager,Office Worker,4,221.42,2013.54,2024-07-20,2024-07-20
+ORD-10165,Americano,Small,Credit Card,Pasig,Barista,Tourist,3,257.71,2260.9,2024-05-15,2024-05-20
+ORD-10166,Espresso,Small,Maya,Makati,Cashier,Office Worker,3,130.82,2281.53,2026-02-05,2026-02-08
+ORD-10167,Americano,Small,Cash,Taguig,Server,Regular,5,178.21,1093.1,2024-05-11,2024-05-11
+ORD-10168,Cappuccino,Large,Credit Card,Quezon City,Barista,Tourist,1,286.65,2705.79,2024-12-25,2024-12-30
+ORD-10169,Macchiato,Small,GCash,Pasig,Manager,Office Worker,2,139.02,1914.62,2024-11-13,2024-11-13
+ORD-10170,Cappuccino,Large,Cash,Quezon City,Manager,Student,4,151.89,783.78,2026-02-15,2026-02-20
+ORD-10171,Americano,Medium,Maya,Pasig,Manager,Regular,4,118.66,492.05,2026-05-01,2026-05-04
+ORD-10172,Macchiato,Small,GCash,Manila,Barista,Office Worker,1,176.4,2261.76,2025-08-03,2025-08-03
+ORD-10173,Mocha,Large,GCash,Quezon City,Cashier,Tourist,9,122.68,1973.87,2025-10-28,2025-10-28
+ORD-10174,Americano,Large,Credit Card,Makati,Manager,Regular,7,223.6,1674.04,2024-06-13,2024-06-18
+ORD-10175,Latte,Large,GCash,Makati,Manager,Regular,1,157.87,2051.07,2025-06-25,2025-06-28
+ORD-10176,Americano,Medium,GCash,Pasig,Manager,Tourist,5,158.19,1001.35,2025-05-24,2025-05-25
+ORD-10177,Americano,Medium,GCash,Pasig,Cashier,Student,9,92.21,180.95,2025-01-26,2025-01-31
+ORD-10178,Americano,Small,Cash,Taguig,Manager,Tourist,5,127.75,724.78,2025-03-07,2025-03-11
+ORD-10179,Mocha,Small,Cash,Pasig,Manager,Student,2,144.22,1722.52,2024-11-06,2024-11-11
+ORD-10180,Mocha,Medium,Credit Card,Manila,Cashier,Tourist,9,187.93,1822.26,2024-10-22,2024-10-22
+ORD-10181,Americano,Small,GCash,Quezon City,Server,Regular,2,153.1,947.42,2025-09-27,2025-10-01
+ORD-10182,Latte,Large,GCash,Manila,Barista,Office Worker,7,183.94,1001.79,2026-04-18,2026-04-19
+ORD-10183,Cappuccino,Large,GCash,Taguig,Cashier,Regular,3,123.3,1185.96,2025-05-11,2025-05-13
+ORD-10184,Mocha,Small,GCash,Quezon City,Manager,Regular,8,246.96,1052.11,2024-07-15,2024-07-18
+ORD-10185,Cappuccino,Medium,Cash,Manila,Barista,Office Worker,10,86.31,887.52,2025-12-15,2025-12-19
+ORD-10186,Macchiato,Small,Maya,Taguig,Manager,Student,3,83.79,2847.91,2025-09-24,2025-09-27
+ORD-10187,Latte,Large,Credit Card,Makati,Server,Student,6,97.19,296.67,2025-04-12,2025-04-15
+ORD-10188,Macchiato,Large,Maya,Quezon City,Manager,Tourist,6,291.02,1100.8,2024-07-12,2024-07-16
+ORD-10189,Macchiato,Small,GCash,Pasig,Server,Regular,7,93.91,2866.76,2024-06-23,2024-06-26
+ORD-10190,Cold Brew,Small,GCash,Pasig,Barista,Office Worker,3,250.15,1976.66,2025-06-30,2025-07-01
+ORD-10191,Americano,Large,Cash,Taguig,Barista,Tourist,1,273.54,1203.43,2025-11-27,2025-12-02
+ORD-10192,Americano,Small,GCash,Taguig,Manager,Tourist,8,278.57,778.0,2026-01-27,2026-01-27
+ORD-10193,Cappuccino,Small,GCash,Makati,Barista,Office Worker,6,266.99,2335.8,2025-09-25,2025-09-30
+ORD-10194,Espresso,Small,Cash,Makati,Manager,Student,3,299.44,1498.33,2026-05-05,2026-05-05
+ORD-10195,Espresso,Large,Cash,Taguig,Manager,Tourist,3,223.11,1840.44,2025-07-11,2025-07-14
+ORD-10196,Cold Brew,Large,GCash,Quezon City,Barista,Tourist,9,163.02,178.67,2025-04-18,2025-04-18
+ORD-10197,Cappuccino,Large,Maya,Quezon City,Server,Student,5,287.05,1146.11,2024-10-15,2024-10-19
+ORD-10198,Latte,Small,GCash,Makati,Cashier,Office Worker,5,150.33,200.8,2024-06-22,2024-06-24
+ORD-10199,Espresso,Small,Cash,Makati,Cashier,Tourist,5,177.97,380.19,2026-04-30,2026-05-01
+ORD-10200,Mocha,Large,Maya,Pasig,Cashier,Tourist,10,260.07,2500.66,2025-09-02,2025-09-06
+ORD-10201,Macchiato,Large,GCash,Manila,Barista,Tourist,4,81.12,1289.95,2025-11-09,2025-11-14
+ORD-10202,Cold Brew,Large,Maya,Quezon City,Barista,Regular,9,259.95,477.8,2024-12-17,2024-12-22
+ORD-10203,Americano,Large,Maya,Makati,Manager,Office Worker,10,208.45,541.43,2024-12-03,2024-12-04
+ORD-10204,Latte,Large,GCash,Manila,Cashier,Regular,4,285.89,2079.58,2024-06-22,2024-06-22
+ORD-10205,Macchiato,Large,Credit Card,Makati,Cashier,Tourist,5,264.43,1522.51,2025-06-12,2025-06-13
+ORD-10206,Mocha,Large,Maya,Quezon City,Barista,Student,8,261.07,1514.77,2024-12-22,2024-12-27
+ORD-10207,Cold Brew,Small,Cash,Quezon City,Server,Office Worker,2,123.62,2605.25,2025-09-01,2025-09-03
+ORD-10208,Cold Brew,Large,Cash,Manila,Cashier,Tourist,4,269.42,451.1,2025-01-18,2025-01-20
+ORD-10209,Cold Brew,Large,Credit Card,Taguig,Cashier,Office Worker,6,213.16,1549.48,2025-11-01,2025-11-06
+ORD-10210,Macchiato,Medium,Credit Card,Quezon City,Server,Regular,7,205.96,2694.06,2025-12-27,2025-12-28
+ORD-10211,Mocha,Medium,GCash,Manila,Barista,Regular,8,113.23,1986.75,2026-03-20,2026-03-23
+ORD-10212,Espresso,Small,Cash,Manila,Server,Tourist,5,258.51,1454.89,2024-09-23,2024-09-26
+ORD-10213,Espresso,Small,GCash,Manila,Cashier,Regular,9,252.94,1383.54,2025-04-16,2025-04-21
+ORD-10214,Cold Brew,Small,Maya,Quezon City,Manager,Student,7,231.65,2661.29,2025-10-01,2025-10-06
+ORD-10215,Macchiato,Medium,Maya,Makati,Server,Office Worker,3,189.74,2614.43,2026-04-16,2026-04-17
+ORD-10216,Espresso,Medium,GCash,Makati,Cashier,Regular,8,100.76,2896.15,2025-01-25,2025-01-27
+ORD-10217,Cappuccino,Small,Maya,Manila,Server,Student,6,84.55,1368.72,2025-09-03,2025-09-06
+ORD-10218,Mocha,Large,Cash,Makati,Manager,Office Worker,9,105.08,2438.57,2025-07-18,2025-07-20
+ORD-10219,Espresso,Small,Maya,Pasig,Barista,Office Worker,2,98.16,1954.81,2025-07-09,2025-07-10
+ORD-10220,Americano,Medium,GCash,Makati,Cashier,Student,8,231.67,2839.22,2025-11-02,2025-11-06
+ORD-10221,Macchiato,Medium,Maya,Manila,Manager,Regular,4,121.42,2756.04,2025-09-01,2025-09-02
+ORD-10222,Mocha,Large,Credit Card,Manila,Manager,Regular,1,89.54,1505.25,2024-07-29,2024-08-03
+ORD-10223,Espresso,Medium,Maya,Taguig,Barista,Regular,9,197.99,1472.9,2025-01-30,2025-02-04
+ORD-10224,Espresso,Large,GCash,Quezon City,Server,Tourist,4,150.27,2294.67,2025-11-02,2025-11-03
+ORD-10225,Espresso,Medium,Credit Card,Makati,Barista,Tourist,7,223.13,2118.2,2026-04-01,2026-04-05
+ORD-10226,Cold Brew,Medium,Credit Card,Taguig,Server,Tourist,9,263.47,2098.49,2024-05-21,2024-05-24
+ORD-10227,Cappuccino,Small,Credit Card,Manila,Cashier,Tourist,4,191.44,2138.95,2024-05-18,2024-05-21
+ORD-10228,Cappuccino,Large,Credit Card,Manila,Cashier,Tourist,3,203.81,668.15,2025-08-31,2025-09-04
+ORD-10229,Cappuccino,Small,Maya,Manila,Manager,Student,5,274.53,269.85,2024-07-06,2024-07-11
+ORD-10230,Cappuccino,Large,GCash,Taguig,Manager,Office Worker,4,216.01,844.19,2025-11-04,2025-11-08
+ORD-10231,Cappuccino,Medium,Cash,Manila,Server,Regular,1,137.55,2811.49,2024-08-09,2024-08-11
+ORD-10232,Latte,Small,Credit Card,Makati,Server,Regular,4,240.61,1186.47,2025-02-23,2025-02-24
+ORD-10233,Latte,Large,Cash,Quezon City,Server,Office Worker,10,174.63,403.75,2024-12-15,2024-12-18
+ORD-10234,Cappuccino,Large,GCash,Makati,Server,Student,6,191.25,1960.79,2024-09-22,2024-09-26
+ORD-10235,Macchiato,Small,GCash,Quezon City,Server,Tourist,9,114.29,1447.18,2024-08-19,2024-08-22
+ORD-10236,Cappuccino,Medium,GCash,Manila,Server,Student,8,283.5,641.26,2025-12-13,2025-12-13
+ORD-10237,Macchiato,Small,Credit Card,Makati,Manager,Student,3,207.1,884.5,2024-12-28,2025-01-01
+ORD-10238,Cold Brew,Medium,Credit Card,Quezon City,Manager,Office Worker,2,85.06,611.28,2024-07-15,2024-07-20
+ORD-10239,Mocha,Medium,Maya,Quezon City,Cashier,Student,9,256.28,1167.45,2025-08-11,2025-08-15
+ORD-10240,Mocha,Large,Cash,Manila,Manager,Student,2,110.08,1056.2,2024-07-28,2024-07-31
+ORD-10241,Latte,Small,Credit Card,Makati,Manager,Tourist,9,212.38,2991.64,2025-09-16,2025-09-17
+ORD-10242,Cappuccino,Large,Maya,Pasig,Cashier,Student,5,169.72,2322.04,2025-07-18,2025-07-21
+ORD-10243,Espresso,Small,Credit Card,Taguig,Barista,Regular,4,282.61,768.36,2024-11-01,2024-11-04
+ORD-10244,Cold Brew,Large,Cash,Taguig,Cashier,Student,7,91.76,2368.36,2024-05-23,2024-05-24
+ORD-10245,Mocha,Medium,GCash,Quezon City,Server,Tourist,8,178.68,1244.61,2024-06-11,2024-06-14
+ORD-10246,Espresso,Medium,Credit Card,Pasig,Cashier,Regular,10,146.17,1457.0,2024-12-01,2024-12-06
+ORD-10247,Cappuccino,Small,GCash,Quezon City,Manager,Regular,2,128.76,787.08,2024-05-30,2024-06-02
+ORD-10248,Americano,Large,Cash,Quezon City,Barista,Regular,10,209.02,1900.54,2024-11-22,2024-11-24
+ORD-10249,Macchiato,Large,Maya,Quezon City,Server,Tourist,7,122.59,2340.53,2024-10-21,2024-10-25
+ORD-10250,Cappuccino,Medium,Credit Card,Makati,Server,Tourist,6,116.81,630.33,2025-08-24,2025-08-25
+ORD-10251,Cappuccino,Small,GCash,Pasig,Manager,Tourist,8,99.79,1103.97,2024-06-17,2024-06-22
+ORD-10252,Mocha,Small,GCash,Taguig,Cashier,Tourist,3,200.07,2752.83,2025-09-14,2025-09-19
+ORD-10253,Espresso,Large,Cash,Manila,Manager,Student,4,109.48,2910.23,2024-08-21,2024-08-21
+ORD-10254,Latte,Small,Credit Card,Makati,Server,Tourist,5,163.95,2511.55,2024-08-29,2024-09-01
+ORD-10255,Cold Brew,Large,Credit Card,Quezon City,Server,Office Worker,3,277.89,1541.54,2026-03-23,2026-03-23
+ORD-10256,Macchiato,Small,Credit Card,Pasig,Cashier,Office Worker,5,189.53,1389.66,2025-07-23,2025-07-23
+ORD-10257,Macchiato,Medium,Credit Card,Quezon City,Manager,Tourist,3,180.55,1798.7,2024-08-17,2024-08-18
+ORD-10258,Espresso,Medium,GCash,Manila,Server,Office Worker,1,281.88,592.96,2025-11-28,2025-11-30
+ORD-10259,Latte,Large,Maya,Pasig,Manager,Student,6,122.88,2309.38,2025-10-24,2025-10-27
+ORD-10260,Americano,Large,Maya,Taguig,Barista,Regular,8,170.81,1906.1,2024-05-26,2024-05-26
+ORD-10261,Cappuccino,Large,GCash,Taguig,Server,Student,6,163.0,1747.38,2025-09-22,2025-09-23
+ORD-10262,Mocha,Medium,Credit Card,Taguig,Server,Student,10,238.35,1570.11,2024-08-08,2024-08-10
+ORD-10263,Macchiato,Medium,GCash,Manila,Barista,Student,6,96.41,2244.82,2026-04-19,2026-04-21
+ORD-10264,Cappuccino,Large,Credit Card,Quezon City,Manager,Tourist,7,84.61,2823.23,2025-07-25,2025-07-30
+ORD-10265,Cold Brew,Medium,Credit Card,Manila,Server,Student,3,221.79,1643.33,2024-05-20,2024-05-21
+ORD-10266,Cold Brew,Large,Maya,Quezon City,Barista,Regular,1,213.4,153.9,2025-09-25,2025-09-25
+ORD-10267,Cappuccino,Medium,Maya,Taguig,Server,Tourist,2,192.74,525.61,2025-05-18,2025-05-22
+ORD-10268,Espresso,Small,Credit Card,Pasig,Cashier,Office Worker,8,103.04,938.03,2026-03-07,2026-03-09
+ORD-10269,Mocha,Large,GCash,Taguig,Barista,Student,6,87.89,2281.88,2025-09-14,2025-09-15
+ORD-10270,Cold Brew,Large,Cash,Manila,Barista,Regular,8,128.35,2580.36,2024-11-15,2024-11-19
+ORD-10271,Mocha,Medium,Maya,Manila,Server,Student,10,200.07,1053.18,2025-03-21,2025-03-25
+ORD-10272,Latte,Small,Cash,Pasig,Server,Regular,8,177.35,2653.71,2024-07-28,2024-08-01
+ORD-10273,Mocha,Medium,Credit Card,Taguig,Server,Student,3,203.74,2200.64,2026-03-12,2026-03-16
+ORD-10274,Macchiato,Small,Maya,Manila,Cashier,Student,4,244.63,1144.09,2024-12-03,2024-12-03
+ORD-10275,Espresso,Medium,Maya,Taguig,Manager,Regular,4,80.09,1464.92,2025-07-18,2025-07-21
+ORD-10276,Espresso,Medium,GCash,Quezon City,Manager,Office Worker,3,96.52,203.86,2025-10-31,2025-11-01
+ORD-10277,Latte,Small,GCash,Makati,Manager,Tourist,1,93.53,997.14,2024-08-16,2024-08-17
+ORD-10278,Macchiato,Medium,GCash,Makati,Manager,Regular,9,130.03,2995.4,2025-11-05,2025-11-08
+ORD-10279,Mocha,Small,Cash,Pasig,Manager,Tourist,1,111.98,2539.52,2024-05-30,2024-06-03
+ORD-10280,Espresso,Large,GCash,Taguig,Cashier,Office Worker,9,240.11,2333.03,2024-08-17,2024-08-20
+ORD-10281,Cappuccino,Small,Maya,Makati,Server,Tourist,5,265.96,2861.07,2025-09-17,2025-09-17
+ORD-10282,Espresso,Medium,GCash,Quezon City,Server,Student,3,220.3,1580.31,2025-05-07,2025-05-10
+ORD-10283,Latte,Large,Maya,Manila,Barista,Regular,9,120.8,1073.34,2025-12-30,2025-12-30
+ORD-10284,Mocha,Medium,Cash,Pasig,Server,Office Worker,2,109.31,646.97,2024-05-15,2024-05-17
+ORD-10285,Latte,Medium,Cash,Pasig,Manager,Office Worker,3,227.95,1207.42,2024-07-20,2024-07-20
+ORD-10286,Espresso,Large,GCash,Taguig,Barista,Tourist,3,154.33,2855.58,2026-02-21,2026-02-23
+ORD-10287,Americano,Medium,Maya,Pasig,Cashier,Regular,9,133.48,675.66,2026-01-03,2026-01-06
+ORD-10288,Latte,Medium,GCash,Taguig,Manager,Regular,2,96.06,2365.18,2025-04-12,2025-04-14
+ORD-10289,Latte,Large,Cash,Taguig,Barista,Tourist,1,266.46,2288.95,2025-07-17,2025-07-18
+ORD-10290,Cappuccino,Small,Credit Card,Manila,Cashier,Tourist,2,140.2,2621.17,2026-03-29,2026-04-02
+ORD-10291,Americano,Medium,GCash,Taguig,Server,Tourist,1,226.13,248.86,2025-03-01,2025-03-03
+ORD-10292,Cold Brew,Large,Maya,Makati,Server,Tourist,3,208.74,2950.82,2024-05-15,2024-05-20
+ORD-10293,Espresso,Small,Cash,Manila,Manager,Regular,7,256.61,2064.87,2025-11-22,2025-11-26
+ORD-10294,Espresso,Large,GCash,Manila,Barista,Office Worker,6,172.71,1183.93,2025-10-24,2025-10-25
+ORD-10295,Cold Brew,Large,Maya,Quezon City,Server,Office Worker,10,191.57,1469.5,2025-03-08,2025-03-11
+ORD-10296,Mocha,Large,Credit Card,Quezon City,Barista,Office Worker,4,109.78,1268.99,2025-01-17,2025-01-18
+ORD-10297,Macchiato,Small,Maya,Makati,Cashier,Student,7,257.36,2250.15,2025-07-10,2025-07-11
+ORD-10298,Latte,Small,GCash,Quezon City,Manager,Tourist,8,246.93,382.28,2025-05-20,2025-05-25
+ORD-10299,Espresso,Medium,Maya,Taguig,Manager,Tourist,8,169.88,1755.56,2024-07-28,2024-08-01
+ORD-10300,Mocha,Small,Maya,Manila,Server,Office Worker,2,194.55,2692.53,2024-08-18,2024-08-19
+ORD-10301,Americano,Medium,GCash,Taguig,Barista,Office Worker,3,276.83,2107.19,2024-11-05,2024-11-06
+ORD-10302,Cold Brew,Medium,Maya,Makati,Manager,Office Worker,5,224.17,1808.19,2024-09-28,2024-09-29
+ORD-10303,Cold Brew,Large,Credit Card,Makati,Barista,Tourist,4,130.55,2630.49,2024-08-09,2024-08-14
+ORD-10304,Americano,Medium,Credit Card,Taguig,Manager,Student,5,200.48,1920.42,2025-07-21,2025-07-26
+ORD-10305,Latte,Large,GCash,Taguig,Cashier,Office Worker,6,197.06,1654.38,2025-11-04,2025-11-08
+ORD-10306,Americano,Large,Cash,Makati,Server,Regular,4,258.16,2375.08,2024-09-11,2024-09-12
+ORD-10307,Mocha,Large,Credit Card,Manila,Cashier,Office Worker,9,124.18,724.55,2024-12-25,2024-12-29
+ORD-10308,Espresso,Large,GCash,Taguig,Server,Regular,7,90.3,1395.35,2025-08-11,2025-08-16
+ORD-10309,Cappuccino,Small,GCash,Manila,Cashier,Student,9,144.51,178.08,2024-10-11,2024-10-16
+ORD-10310,Mocha,Small,Credit Card,Manila,Server,Student,6,281.53,2938.69,2025-03-13,2025-03-14
+ORD-10311,Macchiato,Small,Credit Card,Manila,Barista,Regular,2,286.89,1899.43,2024-06-01,2024-06-04
+ORD-10312,Cappuccino,Large,Maya,Taguig,Manager,Student,6,144.46,212.19,2026-01-11,2026-01-12
+ORD-10313,Americano,Medium,GCash,Pasig,Cashier,Student,6,134.43,2745.74,2024-12-02,2024-12-07
+ORD-10314,Latte,Medium,GCash,Makati,Server,Tourist,10,242.97,334.94,2025-07-28,2025-07-30
+ORD-10315,Cappuccino,Large,Credit Card,Manila,Barista,Office Worker,4,177.68,1198.23,2025-06-18,2025-06-21
+ORD-10316,Cold Brew,Large,Credit Card,Taguig,Server,Office Worker,7,281.51,2257.7,2025-10-12,2025-10-16
+ORD-10317,Mocha,Large,GCash,Taguig,Cashier,Student,1,212.76,2562.91,2025-10-13,2025-10-15
+ORD-10318,Espresso,Medium,Cash,Quezon City,Manager,Office Worker,3,138.74,2752.82,2026-01-31,2026-02-04
+ORD-10319,Macchiato,Small,Credit Card,Taguig,Manager,Office Worker,7,112.68,2684.06,2025-05-20,2025-05-22
+ORD-10320,Macchiato,Medium,Maya,Makati,Cashier,Regular,2,163.12,2489.58,2024-09-18,2024-09-20
+ORD-10321,Macchiato,Large,GCash,Manila,Cashier,Tourist,2,158.32,799.72,2025-01-25,2025-01-25
+ORD-10322,Espresso,Small,Credit Card,Pasig,Manager,Student,3,264.78,1895.84,2025-08-13,2025-08-13
+ORD-10323,Cold Brew,Small,GCash,Taguig,Server,Office Worker,2,285.47,2917.48,2025-09-08,2025-09-11
+ORD-10324,Macchiato,Small,Maya,Manila,Server,Regular,9,198.72,1496.93,2026-05-05,2026-05-10
+ORD-10325,Mocha,Large,Credit Card,Manila,Barista,Regular,7,125.86,127.29,2025-03-28,2025-03-31
+ORD-10326,Americano,Large,GCash,Makati,Server,Office Worker,4,286.8,2532.5,2025-03-27,2025-03-30
+ORD-10327,Espresso,Small,GCash,Quezon City,Barista,Regular,5,167.2,996.77,2026-03-16,2026-03-20
+ORD-10328,Cold Brew,Medium,Credit Card,Manila,Server,Regular,9,202.07,2479.03,2024-07-11,2024-07-16
+ORD-10329,Mocha,Medium,Maya,Quezon City,Server,Tourist,4,147.61,2573.57,2025-08-09,2025-08-13
+ORD-10330,Mocha,Small,Credit Card,Quezon City,Manager,Office Worker,2,168.83,771.24,2025-02-13,2025-02-15
+ORD-10331,Americano,Medium,GCash,Makati,Server,Tourist,4,294.69,839.0,2025-11-26,2025-11-28
+ORD-10332,Espresso,Large,GCash,Pasig,Cashier,Office Worker,8,168.6,751.39,2025-04-01,2025-04-02
+ORD-10333,Americano,Small,GCash,Manila,Barista,Student,8,107.04,933.08,2025-10-15,2025-10-16
+ORD-10334,Americano,Small,GCash,Makati,Cashier,Student,2,157.25,2193.83,2025-05-30,2025-06-02
+ORD-10335,Mocha,Small,Credit Card,Makati,Cashier,Tourist,6,251.97,2727.84,2024-05-22,2024-05-22
+ORD-10336,Cappuccino,Medium,GCash,Quezon City,Manager,Office Worker,8,296.22,516.44,2026-04-28,2026-04-28
+ORD-10337,Latte,Medium,Cash,Quezon City,Server,Student,4,86.54,1349.06,2024-10-08,2024-10-13
+ORD-10338,Mocha,Medium,GCash,Manila,Server,Tourist,5,264.11,2423.55,2026-04-14,2026-04-19
+ORD-10339,Cold Brew,Large,Cash,Manila,Barista,Office Worker,8,217.28,2388.34,2024-06-18,2024-06-21
+ORD-10340,Espresso,Small,Maya,Taguig,Barista,Tourist,9,116.8,534.74,2025-09-16,2025-09-19
+ORD-10341,Cold Brew,Small,Maya,Quezon City,Server,Office Worker,2,154.47,1523.21,2024-12-24,2024-12-29
+ORD-10342,Cappuccino,Medium,GCash,Quezon City,Cashier,Student,2,80.47,2173.18,2025-01-07,2025-01-10
+ORD-10343,Mocha,Medium,Credit Card,Taguig,Barista,Regular,10,239.73,2246.85,2024-06-08,2024-06-12
+ORD-10344,Cold Brew,Medium,Maya,Taguig,Manager,Student,2,254.92,1162.79,2024-07-01,2024-07-05
+ORD-10345,Espresso,Large,GCash,Taguig,Cashier,Student,7,291.47,2658.57,2025-08-15,2025-08-18
+ORD-10346,Cappuccino,Medium,Cash,Pasig,Manager,Tourist,3,116.08,148.85,2026-01-12,2026-01-12
+ORD-10347,Latte,Small,Maya,Manila,Server,Office Worker,8,132.9,2795.62,2026-01-01,2026-01-02
+ORD-10348,Espresso,Small,Cash,Makati,Server,Regular,9,266.01,2690.43,2025-06-21,2025-06-26
+ORD-10349,Espresso,Small,Cash,Makati,Server,Tourist,3,169.28,1623.18,2024-08-10,2024-08-11
+ORD-10350,Cold Brew,Large,Credit Card,Manila,Barista,Student,3,201.18,2600.22,2025-07-01,2025-07-05
+ORD-10351,Latte,Large,GCash,Quezon City,Manager,Office Worker,6,164.04,1001.11,2026-04-08,2026-04-11
+ORD-10352,Espresso,Medium,GCash,Pasig,Server,Office Worker,4,174.46,2202.28,2024-08-28,2024-08-30
+ORD-10353,Cappuccino,Medium,Credit Card,Makati,Server,Student,9,214.68,2678.16,2024-10-18,2024-10-21
+ORD-10354,Americano,Medium,Credit Card,Quezon City,Barista,Student,9,294.71,822.8,2024-09-03,2024-09-04
+ORD-10355,Mocha,Small,Cash,Pasig,Barista,Office Worker,7,166.51,641.91,2024-07-27,2024-07-28
+ORD-10356,Mocha,Large,Credit Card,Taguig,Server,Regular,10,191.36,1690.53,2025-07-06,2025-07-06
+ORD-10357,Cappuccino,Small,GCash,Makati,Cashier,Office Worker,6,147.7,2304.14,2024-09-27,2024-10-01
+ORD-10358,Espresso,Small,Cash,Pasig,Server,Office Worker,9,206.15,1505.26,2025-03-07,2025-03-07
+ORD-10359,Americano,Medium,Maya,Pasig,Cashier,Tourist,9,84.31,1946.45,2025-10-05,2025-10-10
+ORD-10360,Americano,Large,Maya,Quezon City,Server,Tourist,7,80.21,234.57,2025-02-06,2025-02-08
+ORD-10361,Mocha,Medium,Credit Card,Quezon City,Server,Office Worker,3,99.16,615.5,2025-10-16,2025-10-20
+ORD-10362,Cold Brew,Small,Maya,Pasig,Server,Tourist,5,201.7,1526.55,2024-12-19,2024-12-23
+ORD-10363,Mocha,Small,Maya,Pasig,Barista,Tourist,7,82.79,1217.73,2025-08-05,2025-08-06
+ORD-10364,Macchiato,Large,Credit Card,Manila,Manager,Office Worker,8,92.86,148.91,2026-01-08,2026-01-08
+ORD-10365,Americano,Medium,GCash,Pasig,Manager,Regular,8,207.04,1907.41,2025-04-11,2025-04-16
+ORD-10366,Macchiato,Large,GCash,Pasig,Barista,Student,2,114.04,2428.3,2026-01-11,2026-01-15
+ORD-10367,Americano,Medium,Cash,Manila,Cashier,Tourist,9,168.76,663.78,2024-05-29,2024-06-01
+ORD-10368,Latte,Medium,Maya,Manila,Cashier,Office Worker,1,179.66,2732.76,2025-08-25,2025-08-28
+ORD-10369,Latte,Medium,GCash,Manila,Cashier,Tourist,4,292.47,1913.93,2025-12-23,2025-12-26
+ORD-10370,Mocha,Medium,GCash,Pasig,Cashier,Office Worker,4,280.12,2359.37,2026-04-05,2026-04-07
+ORD-10371,Cappuccino,Medium,Cash,Quezon City,Manager,Regular,9,299.16,1450.16,2024-07-15,2024-07-20
+ORD-10372,Cold Brew,Large,GCash,Pasig,Cashier,Office Worker,8,170.7,2585.09,2024-05-23,2024-05-24
+ORD-10373,Americano,Large,Cash,Pasig,Cashier,Regular,9,149.84,2739.35,2024-11-21,2024-11-23
+ORD-10374,Latte,Large,Cash,Pasig,Cashier,Student,4,84.29,1858.5,2025-12-06,2025-12-11
+ORD-10375,Americano,Large,GCash,Manila,Cashier,Office Worker,4,226.37,928.38,2024-10-15,2024-10-20
+ORD-10376,Espresso,Large,GCash,Makati,Manager,Student,3,280.89,516.4,2024-09-27,2024-09-30
+ORD-10377,Cold Brew,Small,GCash,Makati,Server,Tourist,1,193.86,351.26,2024-06-27,2024-07-01
+ORD-10378,Macchiato,Large,Cash,Manila,Barista,Office Worker,8,208.86,2860.96,2025-05-04,2025-05-08
+ORD-10379,Americano,Medium,Maya,Quezon City,Cashier,Student,9,129.48,1968.05,2024-10-18,2024-10-20
+ORD-10380,Mocha,Small,Cash,Taguig,Barista,Office Worker,6,160.03,1329.4,2025-11-04,2025-11-05
+ORD-10381,Espresso,Large,Cash,Pasig,Barista,Regular,1,167.17,2302.15,2025-07-02,2025-07-07
+ORD-10382,Mocha,Small,Cash,Pasig,Cashier,Regular,3,210.93,417.0,2025-06-04,2025-06-07
+ORD-10383,Latte,Medium,Cash,Pasig,Barista,Office Worker,9,199.27,1161.76,2025-04-24,2025-04-27
+ORD-10384,Espresso,Medium,GCash,Quezon City,Server,Regular,4,169.7,793.68,2024-10-28,2024-10-30
+ORD-10385,Espresso,Small,Cash,Taguig,Server,Tourist,3,233.83,2668.61,2025-07-14,2025-07-15
+ORD-10386,Espresso,Medium,Credit Card,Taguig,Barista,Regular,10,150.38,1061.74,2024-06-04,2024-06-05
+ORD-10387,Cappuccino,Large,Maya,Pasig,Barista,Student,10,142.62,2641.08,2025-09-04,2025-09-05
+ORD-10388,Macchiato,Medium,Cash,Manila,Cashier,Tourist,9,178.84,2807.49,2025-05-02,2025-05-02
+ORD-10389,Cold Brew,Large,Cash,Makati,Manager,Regular,8,99.24,2394.52,2026-01-21,2026-01-25
+ORD-10390,Espresso,Medium,Credit Card,Pasig,Barista,Student,10,139.43,2758.27,2026-04-25,2026-04-25
+ORD-10391,Americano,Small,Cash,Pasig,Manager,Office Worker,10,172.24,1618.09,2024-07-09,2024-07-13
+ORD-10392,Mocha,Small,GCash,Quezon City,Manager,Tourist,2,203.88,1752.67,2025-04-08,2025-04-11
+ORD-10393,Mocha,Small,Credit Card,Quezon City,Cashier,Regular,9,281.76,133.73,2025-08-31,2025-09-02
+ORD-10394,Cappuccino,Small,Maya,Quezon City,Server,Tourist,4,217.08,494.08,2024-12-10,2024-12-15
+ORD-10395,Cappuccino,Medium,GCash,Makati,Cashier,Office Worker,4,116.4,1493.94,2025-04-28,2025-05-03
+ORD-10396,Mocha,Small,GCash,Taguig,Manager,Tourist,6,115.79,2084.07,2025-09-03,2025-09-06
+ORD-10397,Espresso,Large,Credit Card,Taguig,Server,Regular,5,276.14,233.27,2026-02-18,2026-02-20
+ORD-10398,Macchiato,Large,Maya,Manila,Server,Office Worker,1,243.19,1530.78,2025-05-31,2025-06-02
+ORD-10399,Americano,Small,Cash,Quezon City,Cashier,Regular,1,149.41,732.49,2025-08-29,2025-09-01
+ORD-10400,Macchiato,Small,Maya,Quezon City,Server,Tourist,9,201.09,2219.62,2024-10-20,2024-10-24
+ORD-10401,Macchiato,Medium,Maya,Makati,Barista,Student,3,88.63,2549.57,2025-09-24,2025-09-26
+ORD-10402,Espresso,Small,Cash,Quezon City,Barista,Regular,8,251.96,1485.2,2025-08-15,2025-08-19
+ORD-10403,Cappuccino,Large,Maya,Pasig,Cashier,Regular,5,104.33,2329.59,2025-10-11,2025-10-14
+ORD-10404,Americano,Small,Maya,Makati,Manager,Office Worker,5,265.04,2426.78,2025-09-26,2025-09-30
+ORD-10405,Americano,Medium,GCash,Pasig,Manager,Student,9,116.57,1757.4,2025-07-03,2025-07-08
+ORD-10406,Americano,Large,Maya,Makati,Manager,Tourist,8,107.7,240.02,2024-06-15,2024-06-17
+ORD-10407,Espresso,Medium,Credit Card,Pasig,Cashier,Student,3,248.56,178.01,2026-05-02,2026-05-07
+ORD-10408,Cappuccino,Small,Maya,Makati,Server,Regular,4,194.93,1513.27,2026-04-18,2026-04-20
+ORD-10409,Macchiato,Medium,GCash,Pasig,Manager,Student,8,154.41,2582.98,2024-05-26,2024-05-26
+ORD-10410,Americano,Medium,Credit Card,Quezon City,Cashier,Office Worker,8,292.88,2247.84,2025-09-23,2025-09-24
+ORD-10411,Latte,Large,Cash,Quezon City,Barista,Tourist,7,211.57,2477.96,2024-09-02,2024-09-02
+ORD-10412,Americano,Large,Cash,Pasig,Cashier,Tourist,7,211.17,591.03,2025-10-11,2025-10-14
+ORD-10413,Mocha,Medium,Maya,Makati,Barista,Student,5,248.15,312.35,2026-01-12,2026-01-15
+ORD-10414,Cold Brew,Large,Cash,Pasig,Manager,Regular,4,286.32,1487.67,2024-11-19,2024-11-24
+ORD-10415,Latte,Medium,Maya,Pasig,Cashier,Office Worker,7,172.02,958.03,2024-08-05,2024-08-10
+ORD-10416,Mocha,Medium,Maya,Taguig,Barista,Office Worker,2,230.87,2960.81,2026-02-21,2026-02-26
+ORD-10417,Mocha,Medium,Cash,Pasig,Cashier,Tourist,3,158.84,1650.51,2025-07-30,2025-08-01
+ORD-10418,Americano,Medium,GCash,Manila,Cashier,Regular,7,106.04,2173.52,2025-05-14,2025-05-18
+ORD-10419,Americano,Large,GCash,Pasig,Manager,Tourist,1,138.37,2250.82,2025-07-17,2025-07-19
+ORD-10420,Mocha,Medium,Maya,Taguig,Server,Tourist,6,158.23,571.05,2026-01-16,2026-01-21
+ORD-10421,Espresso,Small,Cash,Manila,Server,Tourist,5,100.37,2360.67,2025-05-22,2025-05-22
+ORD-10422,Macchiato,Medium,Cash,Quezon City,Server,Tourist,9,184.04,1612.85,2026-05-01,2026-05-05
+ORD-10423,Macchiato,Small,GCash,Quezon City,Barista,Student,8,212.26,223.26,2024-07-20,2024-07-24
+ORD-10424,Espresso,Medium,Credit Card,Makati,Barista,Tourist,10,126.38,464.18,2025-01-28,2025-01-30
+ORD-10425,Cappuccino,Medium,Credit Card,Manila,Manager,Tourist,5,159.06,1260.82,2024-11-10,2024-11-14
+ORD-10426,Cold Brew,Medium,Credit Card,Manila,Barista,Student,4,293.13,1647.12,2024-07-04,2024-07-08
+ORD-10427,Cold Brew,Medium,Maya,Manila,Cashier,Regular,1,209.51,2096.94,2024-08-24,2024-08-26
+ORD-10428,Latte,Large,Credit Card,Taguig,Server,Office Worker,5,160.28,1990.95,2025-10-21,2025-10-25
+ORD-10429,Espresso,Medium,Cash,Manila,Manager,Regular,4,253.2,1543.29,2024-08-23,2024-08-25
+ORD-10430,Macchiato,Large,Credit Card,Taguig,Barista,Regular,7,103.62,1036.19,2026-04-04,2026-04-06
+ORD-10431,Mocha,Medium,Cash,Makati,Cashier,Student,3,137.76,1296.26,2024-09-21,2024-09-22
+ORD-10432,Cappuccino,Medium,Maya,Makati,Manager,Regular,2,165.23,754.73,2025-11-28,2025-12-03
+ORD-10433,Macchiato,Large,GCash,Taguig,Barista,Student,1,296.74,660.3,2025-09-06,2025-09-08
+ORD-10434,Americano,Large,Maya,Manila,Manager,Regular,6,184.06,302.36,2024-10-06,2024-10-11
+ORD-10435,Espresso,Medium,GCash,Manila,Manager,Regular,3,281.46,1896.93,2025-05-13,2025-05-14
+ORD-10436,Latte,Medium,Maya,Quezon City,Cashier,Office Worker,3,201.19,2485.25,2025-11-11,2025-11-12
+ORD-10437,Cappuccino,Medium,Credit Card,Makati,Cashier,Regular,8,212.33,445.29,2025-01-22,2025-01-27
+ORD-10438,Mocha,Small,Cash,Makati,Cashier,Tourist,4,112.15,131.86,2025-12-29,2025-12-30
+ORD-10439,Cappuccino,Large,Cash,Quezon City,Barista,Regular,4,291.58,1792.18,2025-04-08,2025-04-09
+ORD-10440,Mocha,Medium,Maya,Quezon City,Barista,Regular,2,209.66,166.05,2026-01-30,2026-01-31
+ORD-10441,Mocha,Medium,Cash,Makati,Cashier,Tourist,10,122.3,767.3,2024-07-27,2024-07-30
+ORD-10442,Cappuccino,Large,GCash,Taguig,Cashier,Student,1,88.5,2110.65,2025-10-18,2025-10-21
+ORD-10443,Mocha,Large,Maya,Manila,Barista,Regular,3,265.5,1487.7,2025-04-22,2025-04-26
+ORD-10444,Americano,Large,GCash,Makati,Cashier,Student,8,210.8,960.14,2024-06-26,2024-06-30
+ORD-10445,Cold Brew,Small,Cash,Pasig,Cashier,Regular,5,125.95,585.66,2025-10-15,2025-10-19
+ORD-10446,Cold Brew,Large,Credit Card,Makati,Server,Regular,2,169.75,2697.64,2025-10-10,2025-10-11
+ORD-10447,Latte,Medium,Cash,Pasig,Server,Regular,2,223.43,1227.21,2025-05-14,2025-05-19
+ORD-10448,Macchiato,Large,Credit Card,Pasig,Cashier,Tourist,7,137.13,1764.85,2026-02-18,2026-02-23
+ORD-10449,Macchiato,Medium,Cash,Makati,Server,Office Worker,3,95.13,1520.87,2024-05-11,2024-05-16
+ORD-10450,Mocha,Large,GCash,Makati,Server,Regular,4,144.96,707.77,2025-08-20,2025-08-22
+ORD-10451,Macchiato,Medium,Maya,Quezon City,Server,Regular,10,170.01,1233.79,2025-07-31,2025-08-04
+ORD-10452,Macchiato,Medium,GCash,Quezon City,Barista,Tourist,6,181.6,423.78,2025-09-29,2025-10-04
+ORD-10453,Mocha,Large,GCash,Taguig,Manager,Student,3,248.39,359.27,2025-08-26,2025-08-28
+ORD-10454,Latte,Large,Cash,Manila,Manager,Student,3,90.95,1650.05,2024-12-16,2024-12-17
+ORD-10455,Mocha,Large,Maya,Taguig,Server,Tourist,1,100.22,2132.09,2024-09-22,2024-09-23
+ORD-10456,Macchiato,Small,Cash,Manila,Barista,Tourist,5,276.6,1924.59,2026-04-09,2026-04-09
+ORD-10457,Cappuccino,Large,Cash,Makati,Cashier,Office Worker,9,214.63,2970.01,2025-10-17,2025-10-22
+ORD-10458,Latte,Small,Credit Card,Pasig,Server,Office Worker,8,118.51,2128.27,2025-07-17,2025-07-21
+ORD-10459,Cold Brew,Small,Maya,Manila,Manager,Student,3,115.57,1314.97,2026-03-13,2026-03-17
+ORD-10460,Americano,Medium,Maya,Quezon City,Cashier,Regular,5,171.26,1077.91,2026-04-09,2026-04-09
+ORD-10461,Macchiato,Large,Cash,Taguig,Barista,Tourist,2,111.04,1914.47,2026-03-17,2026-03-17
+ORD-10462,Cappuccino,Large,Cash,Makati,Barista,Office Worker,7,95.25,1666.16,2025-09-20,2025-09-25
+ORD-10463,Mocha,Large,GCash,Makati,Barista,Office Worker,4,241.87,573.13,2025-10-08,2025-10-11
+ORD-10464,Americano,Small,Cash,Makati,Server,Office Worker,7,256.91,2209.49,2025-12-23,2025-12-27
+ORD-10465,Latte,Medium,Maya,Taguig,Barista,Tourist,9,192.71,1352.22,2024-11-29,2024-12-03
+ORD-10466,Cold Brew,Medium,GCash,Quezon City,Barista,Regular,7,163.83,2214.4,2025-01-18,2025-01-23
+ORD-10467,Espresso,Large,GCash,Taguig,Cashier,Regular,3,124.94,1820.21,2026-03-07,2026-03-12
+ORD-10468,Macchiato,Medium,GCash,Makati,Server,Regular,3,226.42,706.9,2025-03-11,2025-03-11
+ORD-10469,Americano,Small,GCash,Quezon City,Server,Office Worker,6,211.63,323.31,2026-01-05,2026-01-08
+ORD-10470,Latte,Large,Cash,Makati,Server,Tourist,1,177.31,1553.1,2025-01-19,2025-01-21
+ORD-10471,Macchiato,Medium,Credit Card,Quezon City,Barista,Office Worker,4,229.01,411.16,2025-08-19,2025-08-20
+ORD-10472,Cappuccino,Small,Credit Card,Taguig,Cashier,Student,2,253.91,2917.54,2025-04-17,2025-04-21
+ORD-10473,Latte,Small,Credit Card,Makati,Server,Office Worker,3,166.31,2980.57,2025-10-06,2025-10-10
+ORD-10474,Cold Brew,Large,Cash,Pasig,Cashier,Regular,2,267.42,235.9,2025-10-03,2025-10-03
+ORD-10475,Americano,Medium,Maya,Manila,Barista,Tourist,2,269.75,1384.38,2026-03-09,2026-03-11
+ORD-10476,Cappuccino,Medium,Credit Card,Manila,Barista,Regular,1,188.38,2193.26,2025-06-03,2025-06-08
+ORD-10477,Cappuccino,Large,Maya,Taguig,Manager,Tourist,7,258.57,1252.54,2024-07-07,2024-07-07
+ORD-10478,Espresso,Medium,Maya,Taguig,Cashier,Tourist,7,103.12,957.66,2024-07-22,2024-07-24
+ORD-10479,Latte,Small,Cash,Pasig,Manager,Office Worker,9,272.42,1960.95,2024-06-11,2024-06-15
+ORD-10480,Americano,Small,Cash,Taguig,Server,Tourist,5,250.18,1700.36,2026-03-11,2026-03-13
+ORD-10481,Latte,Small,Credit Card,Pasig,Server,Student,3,102.68,1386.45,2024-10-08,2024-10-08
+ORD-10482,Americano,Medium,Maya,Pasig,Server,Student,2,127.69,619.18,2024-10-24,2024-10-28
+ORD-10483,Macchiato,Medium,Cash,Taguig,Manager,Student,10,155.88,597.05,2024-05-31,2024-06-02
+ORD-10484,Latte,Medium,GCash,Makati,Cashier,Tourist,9,158.12,405.3,2024-12-16,2024-12-17
+ORD-10485,Mocha,Small,Maya,Quezon City,Cashier,Office Worker,10,288.87,1882.25,2025-10-22,2025-10-26
+ORD-10486,Cappuccino,Large,Maya,Makati,Cashier,Tourist,6,242.98,2162.25,2025-08-17,2025-08-18
+ORD-10487,Americano,Small,GCash,Pasig,Barista,Office Worker,4,230.27,1223.91,2026-04-10,2026-04-11
+ORD-10488,Macchiato,Small,Maya,Manila,Server,Tourist,2,219.33,686.94,2024-09-30,2024-10-01
+ORD-10489,Americano,Medium,Maya,Manila,Manager,Office Worker,9,171.81,1119.37,2024-05-24,2024-05-29
+ORD-10490,Macchiato,Small,Credit Card,Quezon City,Barista,Office Worker,7,242.25,2757.25,2026-04-10,2026-04-15
+ORD-10491,Cold Brew,Large,Credit Card,Manila,Cashier,Regular,7,172.66,945.08,2024-07-24,2024-07-29
+ORD-10492,Cold Brew,Small,Maya,Taguig,Barista,Office Worker,8,274.41,1748.76,2025-08-29,2025-08-30
+ORD-10493,Americano,Large,Cash,Taguig,Server,Regular,6,115.98,657.94,2024-07-11,2024-07-15
+ORD-10494,Latte,Large,Credit Card,Manila,Barista,Regular,6,135.82,794.04,2025-01-24,2025-01-28
+ORD-10495,Mocha,Large,GCash,Taguig,Cashier,Student,6,187.95,861.16,2025-06-21,2025-06-22
+ORD-10496,Mocha,Large,Cash,Makati,Barista,Regular,1,181.4,697.62,2026-03-24,2026-03-26
+ORD-10497,Cappuccino,Small,Credit Card,Quezon City,Cashier,Office Worker,3,105.91,2446.02,2025-12-01,2025-12-05
+ORD-10498,Macchiato,Large,Maya,Quezon City,Server,Tourist,4,208.17,1665.6,2024-07-02,2024-07-06
+ORD-10499,Americano,Large,Credit Card,Taguig,Server,Regular,3,237.35,617.56,2025-07-06,2025-07-08
+ORD-10500,Mocha,Medium,Credit Card,Taguig,Barista,Regular,6,155.52,1070.13,2026-01-29,2026-01-31
+ORD-10501,Latte,Large,Cash,Quezon City,Manager,Student,9,283.98,629.34,2026-02-18,2026-02-23
+ORD-10502,Espresso,Small,Credit Card,Manila,Manager,Student,4,205.24,123.48,2025-12-02,2025-12-06
+ORD-10503,Americano,Small,GCash,Quezon City,Server,Regular,4,264.2,1048.62,2025-04-16,2025-04-19
+ORD-10504,Mocha,Medium,Credit Card,Pasig,Barista,Regular,5,294.78,2851.42,2025-01-26,2025-01-27
+ORD-10505,Mocha,Small,GCash,Taguig,Manager,Tourist,6,127.9,2206.81,2025-04-26,2025-04-27
+ORD-10506,Espresso,Medium,Maya,Quezon City,Barista,Regular,8,85.88,744.36,2024-10-30,2024-11-02
+ORD-10507,Cold Brew,Small,GCash,Manila,Server,Tourist,6,162.32,2383.25,2025-04-21,2025-04-25
+ORD-10508,Mocha,Small,Maya,Pasig,Cashier,Office Worker,7,291.62,792.26,2025-04-16,2025-04-21
+ORD-10509,Macchiato,Medium,Maya,Pasig,Cashier,Office Worker,2,147.71,732.22,2025-11-03,2025-11-03
+ORD-10510,Latte,Large,Cash,Manila,Manager,Student,2,188.98,972.13,2024-11-13,2024-11-18
+ORD-10511,Cappuccino,Small,Maya,Pasig,Barista,Regular,4,133.02,674.2,2026-05-05,2026-05-06
+ORD-10512,Macchiato,Small,GCash,Manila,Server,Regular,2,218.59,2551.62,2025-05-15,2025-05-19
+ORD-10513,Mocha,Large,Maya,Taguig,Barista,Office Worker,3,207.72,2864.12,2024-06-12,2024-06-12
+ORD-10514,Cappuccino,Small,Credit Card,Pasig,Barista,Office Worker,6,112.1,1386.14,2025-11-06,2025-11-06
+ORD-10515,Cold Brew,Medium,GCash,Taguig,Manager,Tourist,3,115.4,1229.98,2025-05-23,2025-05-25
+ORD-10516,Espresso,Large,Cash,Makati,Server,Regular,10,115.14,2701.02,2025-05-28,2025-05-29
+ORD-10517,Latte,Medium,GCash,Quezon City,Cashier,Student,7,156.63,1117.65,2026-05-04,2026-05-06
+ORD-10518,Mocha,Large,Maya,Taguig,Server,Student,9,80.91,166.53,2025-08-28,2025-09-02
+ORD-10519,Cold Brew,Small,Credit Card,Makati,Cashier,Office Worker,7,274.96,2648.91,2025-08-13,2025-08-18
+ORD-10520,Cold Brew,Large,Cash,Pasig,Manager,Tourist,8,213.92,2137.7,2026-02-13,2026-02-15
+ORD-10521,Macchiato,Medium,Cash,Makati,Manager,Regular,9,230.94,762.82,2025-07-30,2025-08-04
+ORD-10522,Cold Brew,Small,Maya,Taguig,Manager,Tourist,3,195.85,1483.23,2026-01-12,2026-01-15
+ORD-10523,Mocha,Small,Maya,Quezon City,Server,Regular,8,202.84,1157.06,2024-10-08,2024-10-10
+ORD-10524,Latte,Medium,Cash,Quezon City,Cashier,Tourist,5,145.04,1767.53,2025-03-10,2025-03-11
+ORD-10525,Espresso,Large,Cash,Pasig,Manager,Regular,9,235.49,2971.23,2024-11-25,2024-11-26
+ORD-10526,Macchiato,Large,GCash,Manila,Manager,Student,6,236.2,2911.05,2025-08-16,2025-08-16
+ORD-10527,Mocha,Medium,Credit Card,Makati,Manager,Office Worker,4,120.4,241.19,2025-11-16,2025-11-18
+ORD-10528,Latte,Medium,Maya,Pasig,Barista,Tourist,9,235.22,1528.03,2025-03-30,2025-04-01
+ORD-10529,Cold Brew,Medium,Maya,Manila,Server,Regular,3,99.78,1710.2,2026-03-25,2026-03-28
+ORD-10530,Espresso,Medium,Credit Card,Quezon City,Server,Regular,4,99.91,2557.8,2025-08-06,2025-08-08
+ORD-10531,Cappuccino,Medium,Credit Card,Pasig,Barista,Regular,8,261.45,1132.24,2025-10-19,2025-10-19
+ORD-10532,Mocha,Medium,Cash,Taguig,Manager,Tourist,6,202.74,2109.27,2026-01-05,2026-01-05
+ORD-10533,Cappuccino,Large,Cash,Taguig,Server,Student,5,220.74,2848.34,2024-10-08,2024-10-11
+ORD-10534,Mocha,Small,Maya,Pasig,Cashier,Tourist,6,179.42,780.25,2025-06-15,2025-06-16
+ORD-10535,Mocha,Large,Maya,Manila,Manager,Regular,9,208.78,2537.37,2024-08-09,2024-08-14
+ORD-10536,Espresso,Medium,Maya,Manila,Manager,Tourist,3,135.14,2230.03,2024-10-11,2024-10-13
+ORD-10537,Cappuccino,Medium,GCash,Manila,Server,Regular,5,186.66,1511.94,2024-07-25,2024-07-27
+ORD-10538,Macchiato,Medium,Cash,Quezon City,Barista,Regular,4,294.65,1870.67,2025-05-22,2025-05-23
+ORD-10539,Espresso,Large,Maya,Quezon City,Cashier,Office Worker,10,169.59,1140.94,2025-03-02,2025-03-06
+ORD-10540,Cold Brew,Small,GCash,Makati,Server,Student,3,239.27,1717.76,2024-06-17,2024-06-21
+ORD-10541,Macchiato,Small,Cash,Taguig,Cashier,Student,6,171.89,1501.76,2024-10-03,2024-10-05
+ORD-10542,Macchiato,Large,GCash,Quezon City,Manager,Regular,10,258.7,180.04,2024-11-10,2024-11-12
+ORD-10543,Mocha,Large,Maya,Manila,Cashier,Regular,9,119.65,2954.05,2025-12-13,2025-12-13
+ORD-10544,Espresso,Medium,GCash,Makati,Server,Student,1,153.36,123.74,2025-10-02,2025-10-05
+ORD-10545,Espresso,Small,Credit Card,Manila,Server,Office Worker,8,220.63,1765.94,2026-05-05,2026-05-05
+ORD-10546,Cappuccino,Large,Maya,Manila,Manager,Student,4,228.96,888.59,2024-07-30,2024-08-03
+ORD-10547,Latte,Large,Cash,Quezon City,Server,Office Worker,9,114.03,170.21,2024-07-13,2024-07-17
+ORD-10548,Mocha,Medium,Credit Card,Taguig,Cashier,Student,4,186.82,432.57,2025-12-01,2025-12-01
+ORD-10549,Macchiato,Small,Cash,Taguig,Cashier,Student,2,288.32,1694.62,2025-04-12,2025-04-16
+ORD-10550,Cappuccino,Medium,Credit Card,Manila,Manager,Office Worker,6,225.86,269.07,2024-12-12,2024-12-13
+ORD-10551,Americano,Medium,Credit Card,Pasig,Server,Tourist,4,183.3,435.35,2025-07-09,2025-07-10
+ORD-10552,Macchiato,Large,Maya,Quezon City,Manager,Office Worker,7,290.38,2238.96,2024-08-28,2024-09-01
+ORD-10553,Mocha,Medium,Maya,Pasig,Cashier,Student,6,125.56,2517.59,2025-08-11,2025-08-15
+ORD-10554,Latte,Small,Maya,Pasig,Manager,Office Worker,6,182.01,490.72,2024-10-07,2024-10-12
+ORD-10555,Cappuccino,Small,Cash,Pasig,Server,Student,4,149.53,1875.12,2024-09-25,2024-09-28
+ORD-10556,Mocha,Small,Cash,Quezon City,Server,Student,9,236.72,2578.76,2025-12-31,2026-01-04
+ORD-10557,Espresso,Large,GCash,Manila,Manager,Regular,5,108.34,633.11,2025-03-08,2025-03-09
+ORD-10558,Espresso,Medium,Maya,Taguig,Server,Regular,10,117.04,1243.26,2024-10-11,2024-10-12
+ORD-10559,Espresso,Large,GCash,Pasig,Barista,Student,9,190.47,2075.14,2025-02-28,2025-03-04
+ORD-10560,Mocha,Medium,Maya,Quezon City,Barista,Student,5,200.44,531.62,2024-05-09,2024-05-09
+ORD-10561,Latte,Small,Cash,Makati,Server,Regular,3,253.13,2627.26,2026-01-18,2026-01-23
+ORD-10562,Latte,Large,Credit Card,Pasig,Server,Regular,9,203.58,1776.49,2026-02-09,2026-02-14
+ORD-10563,Cappuccino,Large,GCash,Pasig,Cashier,Office Worker,5,119.66,656.05,2025-02-25,2025-03-01
+ORD-10564,Mocha,Medium,Cash,Makati,Cashier,Student,7,216.62,721.18,2024-08-09,2024-08-10
+ORD-10565,Mocha,Small,Cash,Pasig,Cashier,Office Worker,9,118.2,2511.59,2026-02-20,2026-02-24
+ORD-10566,Cold Brew,Small,Maya,Taguig,Server,Regular,6,222.11,2687.1,2026-04-28,2026-04-30
+ORD-10567,Americano,Large,Maya,Pasig,Server,Office Worker,1,123.4,1977.9,2024-10-26,2024-10-26
+ORD-10568,Mocha,Medium,GCash,Manila,Manager,Tourist,8,141.25,147.73,2026-04-16,2026-04-16
+ORD-10569,Latte,Small,Cash,Makati,Manager,Student,10,214.45,1294.62,2025-01-14,2025-01-14
+ORD-10570,Latte,Small,GCash,Makati,Cashier,Office Worker,10,225.42,1162.07,2024-11-29,2024-12-03
+ORD-10571,Cappuccino,Medium,Credit Card,Pasig,Barista,Office Worker,5,85.65,2936.76,2024-06-01,2024-06-05
+ORD-10572,Espresso,Large,Credit Card,Makati,Cashier,Tourist,3,87.48,2907.1,2026-04-09,2026-04-11
+ORD-10573,Macchiato,Medium,GCash,Manila,Manager,Office Worker,10,180.33,310.72,2026-04-15,2026-04-17
+ORD-10574,Mocha,Medium,GCash,Taguig,Manager,Office Worker,4,177.4,2947.58,2025-11-05,2025-11-10
+ORD-10575,Cappuccino,Small,GCash,Manila,Manager,Regular,3,84.86,1440.51,2025-02-09,2025-02-11
+ORD-10576,Cappuccino,Small,Cash,Makati,Barista,Regular,8,258.14,1575.4,2025-08-04,2025-08-04
+ORD-10577,Latte,Small,Cash,Pasig,Manager,Student,3,129.4,548.81,2025-12-12,2025-12-12
+ORD-10578,Mocha,Medium,Cash,Quezon City,Cashier,Office Worker,4,282.22,558.75,2024-11-09,2024-11-12
+ORD-10579,Cappuccino,Large,Maya,Makati,Barista,Tourist,5,86.45,2933.76,2025-04-08,2025-04-13
+ORD-10580,Americano,Small,Cash,Pasig,Cashier,Office Worker,8,256.17,161.13,2025-11-17,2025-11-22
+ORD-10581,Cold Brew,Small,Credit Card,Manila,Barista,Regular,3,190.66,2312.5,2025-03-25,2025-03-30
+ORD-10582,Americano,Large,Maya,Makati,Server,Office Worker,3,116.26,2564.18,2024-08-11,2024-08-11
+ORD-10583,Espresso,Large,Cash,Manila,Barista,Tourist,2,211.38,1092.07,2024-06-20,2024-06-22
+ORD-10584,Espresso,Medium,Cash,Makati,Server,Student,5,254.27,2215.43,2025-11-18,2025-11-21
+ORD-10585,Cold Brew,Small,Cash,Manila,Barista,Tourist,2,228.17,1333.67,2024-10-28,2024-10-29
+ORD-10586,Cappuccino,Large,Cash,Pasig,Server,Student,3,112.63,469.34,2026-01-09,2026-01-11
+ORD-10587,Latte,Small,Maya,Taguig,Server,Regular,10,124.77,2615.29,2024-06-28,2024-06-30
+ORD-10588,Latte,Medium,GCash,Quezon City,Server,Office Worker,10,186.38,643.19,2025-06-18,2025-06-18
+ORD-10589,Espresso,Small,GCash,Taguig,Server,Tourist,5,217.48,203.82,2024-08-13,2024-08-17
+ORD-10590,Americano,Medium,GCash,Pasig,Server,Tourist,10,227.85,952.34,2025-11-12,2025-11-12
+ORD-10591,Cold Brew,Medium,Maya,Manila,Cashier,Student,5,241.25,1163.36,2025-06-07,2025-06-07
+ORD-10592,Cold Brew,Medium,Maya,Makati,Cashier,Tourist,1,259.98,1137.96,2024-05-17,2024-05-21
+ORD-10593,Espresso,Large,Maya,Pasig,Cashier,Student,8,296.68,768.8,2026-05-01,2026-05-06
+ORD-10594,Cappuccino,Large,Credit Card,Quezon City,Server,Regular,9,257.79,2936.1,2024-11-13,2024-11-14
+ORD-10595,Cold Brew,Small,Credit Card,Pasig,Manager,Student,4,232.3,2090.54,2026-01-08,2026-01-11
+ORD-10596,Cold Brew,Medium,Credit Card,Manila,Cashier,Tourist,7,252.06,1381.77,2025-07-09,2025-07-14
+ORD-10597,Espresso,Large,GCash,Taguig,Barista,Tourist,10,99.07,2913.87,2024-12-29,2024-12-30
+ORD-10598,Mocha,Large,Credit Card,Quezon City,Server,Office Worker,8,226.62,2818.1,2025-11-07,2025-11-08
+ORD-10599,Cappuccino,Medium,Maya,Quezon City,Server,Student,1,141.25,1312.87,2025-01-30,2025-01-31
+ORD-10600,Cold Brew,Large,Cash,Manila,Barista,Office Worker,4,212.56,2914.35,2026-05-05,2026-05-06
+ORD-10601,Espresso,Large,Credit Card,Pasig,Barista,Tourist,7,132.05,859.51,2025-10-15,2025-10-17
+ORD-10602,Cold Brew,Large,Cash,Manila,Cashier,Regular,10,175.6,2807.43,2025-03-26,2025-03-26
+ORD-10603,Americano,Medium,Credit Card,Makati,Cashier,Tourist,5,156.34,2487.7,2024-05-18,2024-05-22
+ORD-10604,Macchiato,Small,Maya,Quezon City,Manager,Office Worker,5,98.62,685.09,2024-08-26,2024-08-31
+ORD-10605,Americano,Small,Cash,Quezon City,Server,Tourist,6,255.15,176.75,2025-08-25,2025-08-29
+ORD-10606,Espresso,Large,Cash,Pasig,Manager,Tourist,2,228.24,2300.96,2024-06-27,2024-06-27
+ORD-10607,Cold Brew,Medium,GCash,Pasig,Cashier,Regular,6,203.06,2751.93,2025-08-05,2025-08-08
+ORD-10608,Espresso,Small,GCash,Pasig,Barista,Student,1,183.35,1044.56,2024-07-20,2024-07-23
+ORD-10609,Americano,Medium,Cash,Taguig,Barista,Regular,4,251.33,2066.83,2025-06-16,2025-06-17
+ORD-10610,Latte,Small,GCash,Taguig,Barista,Regular,10,243.75,1376.19,2024-07-05,2024-07-09
+ORD-10611,Americano,Large,GCash,Taguig,Manager,Regular,1,262.95,2428.23,2024-06-23,2024-06-24
+ORD-10612,Espresso,Small,GCash,Makati,Barista,Student,4,142.42,1684.27,2026-04-12,2026-04-17
+ORD-10613,Macchiato,Large,Maya,Pasig,Cashier,Tourist,8,144.36,582.9,2024-11-01,2024-11-02
+ORD-10614,Macchiato,Small,GCash,Manila,Server,Student,3,246.08,1004.39,2024-10-11,2024-10-12
+ORD-10615,Cold Brew,Medium,Cash,Manila,Cashier,Office Worker,8,140.61,1045.15,2025-07-12,2025-07-13
+ORD-10616,Espresso,Medium,Cash,Taguig,Server,Office Worker,2,207.63,1771.99,2025-01-14,2025-01-19
+ORD-10617,Espresso,Medium,Cash,Makati,Cashier,Office Worker,7,214.29,968.48,2026-04-05,2026-04-06
+ORD-10618,Mocha,Large,GCash,Taguig,Manager,Tourist,10,155.26,861.06,2024-06-28,2024-06-30
+ORD-10619,Latte,Large,GCash,Manila,Barista,Regular,10,238.25,1208.01,2025-06-19,2025-06-21
+ORD-10620,Latte,Large,Credit Card,Taguig,Manager,Office Worker,6,249.7,2098.59,2024-10-21,2024-10-22
+ORD-10621,Cold Brew,Medium,Credit Card,Taguig,Server,Student,5,266.97,1709.91,2025-09-05,2025-09-09
+ORD-10622,Americano,Large,Maya,Quezon City,Cashier,Office Worker,9,139.56,2154.18,2025-07-27,2025-07-27
+ORD-10623,Latte,Small,Credit Card,Manila,Cashier,Regular,6,280.06,2682.27,2025-11-01,2025-11-01
+ORD-10624,Macchiato,Small,Maya,Manila,Server,Office Worker,4,169.06,801.75,2024-08-04,2024-08-08
+ORD-10625,Cold Brew,Large,Cash,Manila,Barista,Student,10,234.45,1714.86,2025-10-09,2025-10-12
+ORD-10626,Macchiato,Medium,Maya,Taguig,Server,Tourist,8,201.08,2407.31,2025-06-11,2025-06-12
+ORD-10627,Latte,Large,Credit Card,Makati,Server,Student,10,264.91,1878.86,2026-04-29,2026-04-29
+ORD-10628,Americano,Small,GCash,Makati,Cashier,Tourist,10,114.15,368.13,2024-12-22,2024-12-25
+ORD-10629,Latte,Large,Credit Card,Quezon City,Cashier,Office Worker,5,87.17,2205.64,2025-12-12,2025-12-12
+ORD-10630,Latte,Large,Maya,Pasig,Manager,Tourist,7,245.41,1464.46,2024-10-08,2024-10-09
+ORD-10631,Latte,Large,Maya,Pasig,Manager,Student,5,199.51,455.01,2024-12-04,2024-12-04
+ORD-10632,Cappuccino,Small,Maya,Quezon City,Server,Office Worker,9,157.27,1681.07,2025-04-15,2025-04-19
+ORD-10633,Cold Brew,Small,Credit Card,Taguig,Server,Office Worker,1,95.43,1897.92,2025-01-02,2025-01-02
+ORD-10634,Latte,Medium,Cash,Pasig,Manager,Tourist,4,213.09,1146.19,2025-02-02,2025-02-04
+ORD-10635,Mocha,Small,Cash,Quezon City,Manager,Regular,10,104.68,552.17,2025-07-15,2025-07-19
+ORD-10636,Cold Brew,Large,Maya,Manila,Manager,Regular,2,216.63,884.17,2024-12-17,2024-12-22
+ORD-10637,Espresso,Large,Cash,Taguig,Cashier,Office Worker,5,158.78,1600.25,2024-08-10,2024-08-14
+ORD-10638,Cappuccino,Medium,Credit Card,Manila,Manager,Office Worker,2,177.86,2921.27,2025-01-19,2025-01-24
+ORD-10639,Espresso,Large,GCash,Manila,Server,Regular,6,273.62,580.63,2024-09-10,2024-09-14
+ORD-10640,Latte,Small,Cash,Quezon City,Manager,Student,5,273.33,1428.71,2026-01-02,2026-01-06
+ORD-10641,Americano,Small,Maya,Pasig,Cashier,Tourist,9,248.42,328.91,2026-01-23,2026-01-25
+ORD-10642,Americano,Large,Cash,Manila,Barista,Student,2,152.83,1148.63,2024-09-12,2024-09-13
+ORD-10643,Cappuccino,Medium,Credit Card,Quezon City,Server,Office Worker,1,211.26,154.78,2024-08-20,2024-08-23
+ORD-10644,Mocha,Medium,GCash,Taguig,Cashier,Regular,9,104.31,1454.31,2025-01-17,2025-01-20
+ORD-10645,Americano,Medium,Credit Card,Pasig,Barista,Regular,10,88.04,583.99,2024-12-24,2024-12-29
+ORD-10646,Cold Brew,Large,Cash,Makati,Cashier,Student,8,152.0,2887.23,2025-08-25,2025-08-28
+ORD-10647,Mocha,Small,Maya,Manila,Server,Student,8,91.12,382.19,2024-10-09,2024-10-11
+ORD-10648,Latte,Small,Credit Card,Taguig,Server,Regular,9,266.25,162.42,2025-05-09,2025-05-13
+ORD-10649,Cappuccino,Small,Maya,Manila,Cashier,Regular,2,282.92,658.76,2025-05-02,2025-05-02
+ORD-10650,Mocha,Medium,GCash,Taguig,Server,Regular,8,117.7,288.77,2025-05-08,2025-05-11
+ORD-10651,Espresso,Small,Credit Card,Taguig,Server,Student,8,137.19,2168.73,2026-02-22,2026-02-25
+ORD-10652,Americano,Large,Maya,Quezon City,Manager,Regular,9,240.44,1300.55,2025-09-04,2025-09-09
+ORD-10653,Cappuccino,Small,GCash,Manila,Barista,Office Worker,4,159.43,2359.78,2026-02-19,2026-02-22
+ORD-10654,Mocha,Small,Maya,Taguig,Manager,Student,7,252.56,1380.24,2024-07-28,2024-07-28
+ORD-10655,Latte,Small,Credit Card,Quezon City,Cashier,Student,8,230.78,476.45,2024-09-08,2024-09-10
+ORD-10656,Espresso,Large,Credit Card,Manila,Barista,Tourist,4,141.48,1972.63,2024-07-16,2024-07-17
+ORD-10657,Macchiato,Large,GCash,Taguig,Server,Student,6,114.5,1132.04,2025-01-18,2025-01-18
+ORD-10658,Cold Brew,Small,Maya,Taguig,Server,Regular,4,139.75,1951.05,2026-04-21,2026-04-25
+ORD-10659,Americano,Large,Cash,Makati,Cashier,Office Worker,8,144.84,1537.27,2026-01-05,2026-01-09
+ORD-10660,Latte,Large,GCash,Pasig,Manager,Regular,7,161.61,296.37,2026-02-03,2026-02-08
+ORD-10661,Cappuccino,Small,Cash,Quezon City,Cashier,Student,4,232.07,2662.44,2024-05-20,2024-05-21
+ORD-10662,Cappuccino,Medium,Cash,Makati,Cashier,Regular,1,142.45,2483.36,2025-01-05,2025-01-07
+ORD-10663,Espresso,Large,Cash,Makati,Server,Student,9,88.11,2513.99,2024-06-03,2024-06-06
+ORD-10664,Latte,Large,Cash,Pasig,Server,Tourist,4,279.32,2844.24,2026-02-13,2026-02-18
+ORD-10665,Americano,Medium,GCash,Manila,Manager,Regular,10,140.71,2617.91,2026-02-17,2026-02-17
+ORD-10666,Latte,Medium,Credit Card,Pasig,Barista,Tourist,9,152.43,1228.96,2024-10-06,2024-10-10
+ORD-10667,Espresso,Small,Credit Card,Pasig,Cashier,Office Worker,9,82.61,2751.97,2024-12-05,2024-12-07
+ORD-10668,Macchiato,Small,GCash,Manila,Manager,Student,2,129.58,1645.49,2024-12-03,2024-12-08
+ORD-10669,Mocha,Large,GCash,Taguig,Cashier,Office Worker,10,229.91,1481.6,2025-05-20,2025-05-22
+ORD-10670,Cold Brew,Medium,GCash,Manila,Manager,Tourist,9,223.23,239.93,2026-02-02,2026-02-05
+ORD-10671,Espresso,Small,Cash,Quezon City,Manager,Office Worker,4,209.58,1480.09,2025-02-03,2025-02-08
+ORD-10672,Cappuccino,Large,Credit Card,Quezon City,Server,Regular,8,139.13,953.75,2025-09-08,2025-09-13
+ORD-10673,Americano,Large,Maya,Pasig,Barista,Regular,9,185.68,591.93,2024-05-22,2024-05-26
+ORD-10674,Cold Brew,Medium,Maya,Quezon City,Manager,Tourist,6,197.19,2585.11,2025-04-22,2025-04-27
+ORD-10675,Espresso,Large,Credit Card,Quezon City,Cashier,Regular,4,268.73,105.25,2024-11-14,2024-11-16
+ORD-10676,Macchiato,Small,Credit Card,Makati,Manager,Office Worker,4,208.57,195.5,2024-06-26,2024-07-01
+ORD-10677,Latte,Medium,Credit Card,Pasig,Server,Regular,7,150.51,371.54,2025-07-06,2025-07-07
+ORD-10678,Cappuccino,Large,Maya,Makati,Server,Regular,4,270.79,278.96,2025-08-11,2025-08-11
+ORD-10679,Latte,Medium,GCash,Makati,Barista,Office Worker,10,124.28,2070.85,2025-11-08,2025-11-12
+ORD-10680,Latte,Small,Cash,Taguig,Barista,Student,10,271.27,2717.87,2025-12-21,2025-12-21
+ORD-10681,Americano,Small,Maya,Pasig,Manager,Student,2,255.1,1358.13,2024-07-17,2024-07-18
+ORD-10682,Cappuccino,Medium,Maya,Manila,Manager,Regular,7,133.78,1303.99,2024-09-19,2024-09-19
+ORD-10683,Mocha,Small,GCash,Pasig,Manager,Office Worker,3,80.9,1314.48,2025-03-04,2025-03-05
+ORD-10684,Espresso,Medium,Cash,Makati,Barista,Regular,2,254.5,552.22,2024-07-20,2024-07-22
+ORD-10685,Macchiato,Small,Maya,Pasig,Cashier,Regular,10,251.57,1679.23,2025-07-30,2025-08-03
+ORD-10686,Americano,Large,Cash,Manila,Server,Regular,4,283.04,1717.0,2024-12-07,2024-12-09
+ORD-10687,Cold Brew,Medium,Cash,Taguig,Barista,Student,5,151.71,425.5,2025-12-16,2025-12-20
+ORD-10688,Americano,Small,Maya,Taguig,Barista,Regular,7,160.8,2247.24,2025-08-30,2025-09-03
+ORD-10689,Latte,Large,Credit Card,Taguig,Cashier,Tourist,9,243.36,959.69,2024-05-13,2024-05-15
+ORD-10690,Americano,Medium,Cash,Makati,Server,Student,9,278.81,1316.09,2025-04-10,2025-04-13
+ORD-10691,Cappuccino,Large,Maya,Quezon City,Server,Office Worker,5,290.32,2201.55,2025-04-01,2025-04-05
+ORD-10692,Mocha,Large,Cash,Pasig,Server,Tourist,5,270.84,1988.31,2024-06-01,2024-06-02
+ORD-10693,Cold Brew,Medium,Maya,Pasig,Server,Office Worker,4,127.91,582.84,2024-11-14,2024-11-17
+ORD-10694,Cold Brew,Small,Maya,Pasig,Manager,Office Worker,6,297.78,1311.26,2025-01-09,2025-01-13
+ORD-10695,Espresso,Small,Credit Card,Taguig,Barista,Student,10,87.08,2406.11,2026-04-04,2026-04-05
+ORD-10696,Latte,Large,GCash,Manila,Cashier,Tourist,10,122.53,2721.35,2025-12-09,2025-12-10
+ORD-10697,Americano,Small,Maya,Manila,Cashier,Student,6,123.98,1645.73,2025-12-02,2025-12-03
+ORD-10698,Cold Brew,Small,Credit Card,Taguig,Barista,Office Worker,5,176.48,2277.73,2025-02-24,2025-02-25
+ORD-10699,Espresso,Medium,GCash,Manila,Server,Office Worker,7,248.4,2682.36,2025-06-04,2025-06-07
+ORD-10700,Macchiato,Large,Credit Card,Taguig,Barista,Regular,2,157.36,563.18,2024-07-02,2024-07-05
+ORD-10701,Espresso,Small,Credit Card,Pasig,Server,Tourist,8,140.55,106.48,2024-09-26,2024-10-01
+ORD-10702,Cold Brew,Large,Cash,Quezon City,Cashier,Regular,8,127.64,213.3,2024-07-25,2024-07-25
+ORD-10703,Latte,Large,Cash,Manila,Barista,Student,7,122.68,2405.0,2025-11-11,2025-11-15
+ORD-10704,Cold Brew,Medium,Credit Card,Taguig,Manager,Office Worker,4,104.4,859.52,2024-07-20,2024-07-25
+ORD-10705,Cappuccino,Small,GCash,Pasig,Server,Office Worker,1,274.95,2640.03,2024-05-22,2024-05-26
+ORD-10706,Americano,Large,Maya,Taguig,Manager,Student,7,166.86,1945.2,2025-10-16,2025-10-18
+ORD-10707,Americano,Medium,Maya,Taguig,Manager,Office Worker,2,85.91,1529.39,2025-06-25,2025-06-27
+ORD-10708,Espresso,Small,GCash,Makati,Barista,Tourist,5,115.01,883.87,2025-02-20,2025-02-20
+ORD-10709,Americano,Medium,GCash,Pasig,Manager,Regular,9,160.52,723.5,2024-10-29,2024-10-29
+ORD-10710,Cappuccino,Small,Credit Card,Manila,Barista,Office Worker,8,265.51,2247.77,2026-05-05,2026-05-10
+ORD-10711,Mocha,Small,Cash,Makati,Manager,Office Worker,7,233.43,563.03,2025-08-17,2025-08-22
+ORD-10712,Latte,Large,Maya,Pasig,Server,Office Worker,6,211.07,2742.27,2025-08-31,2025-09-01
+ORD-10713,Americano,Small,GCash,Pasig,Server,Student,3,257.61,2145.13,2024-08-19,2024-08-24
+ORD-10714,Mocha,Medium,Cash,Taguig,Manager,Office Worker,6,208.42,2194.54,2024-06-15,2024-06-19
+ORD-10715,Mocha,Small,Credit Card,Quezon City,Server,Tourist,6,97.56,1406.11,2025-11-20,2025-11-24
+ORD-10716,Cappuccino,Large,Credit Card,Pasig,Manager,Tourist,1,297.19,1397.87,2024-11-16,2024-11-17
+ORD-10717,Cold Brew,Small,Credit Card,Taguig,Server,Student,5,162.34,1612.21,2025-04-13,2025-04-18
+ORD-10718,Mocha,Medium,Maya,Quezon City,Server,Regular,2,248.86,1525.18,2025-04-09,2025-04-10
+ORD-10719,Cold Brew,Medium,Cash,Taguig,Manager,Office Worker,2,216.72,1709.47,2024-09-10,2024-09-14
+ORD-10720,Cold Brew,Large,Maya,Quezon City,Server,Tourist,6,215.62,849.05,2024-10-11,2024-10-16
+ORD-10721,Cold Brew,Medium,Cash,Taguig,Barista,Tourist,10,292.95,563.47,2025-04-22,2025-04-22
+ORD-10722,Mocha,Large,GCash,Manila,Server,Tourist,3,191.94,288.62,2024-07-30,2024-07-31
+ORD-10723,Latte,Medium,Cash,Pasig,Cashier,Office Worker,5,271.71,522.37,2024-08-28,2024-08-31
+ORD-10724,Americano,Medium,Credit Card,Quezon City,Manager,Tourist,7,202.43,1396.87,2024-10-04,2024-10-07
+ORD-10725,Latte,Small,Credit Card,Pasig,Server,Regular,3,233.69,540.4,2024-10-06,2024-10-06
+ORD-10726,Latte,Small,Cash,Quezon City,Server,Tourist,10,85.3,2268.8,2025-02-24,2025-02-24
+ORD-10727,Latte,Large,GCash,Quezon City,Server,Tourist,7,279.86,1750.74,2026-03-25,2026-03-27
+ORD-10728,Americano,Large,Maya,Makati,Server,Regular,9,117.73,1960.87,2024-12-02,2024-12-07
+ORD-10729,Americano,Medium,GCash,Quezon City,Barista,Regular,10,279.54,1333.61,2025-10-02,2025-10-05
+ORD-10730,Americano,Medium,GCash,Manila,Server,Office Worker,9,210.47,968.78,2025-03-31,2025-04-05
+ORD-10731,Espresso,Large,Credit Card,Manila,Server,Student,5,118.24,775.53,2025-02-26,2025-03-01
+ORD-10732,Mocha,Small,Credit Card,Makati,Manager,Student,4,273.97,2473.07,2024-08-09,2024-08-13
+ORD-10733,Espresso,Small,Cash,Quezon City,Server,Student,9,231.6,949.16,2026-04-18,2026-04-21
+ORD-10734,Macchiato,Medium,Credit Card,Manila,Manager,Student,6,116.61,2438.0,2026-02-09,2026-02-13
+ORD-10735,Cappuccino,Small,Credit Card,Manila,Barista,Regular,3,178.42,2289.91,2026-04-24,2026-04-24
+ORD-10736,Espresso,Small,Cash,Makati,Server,Student,7,130.63,990.74,2024-12-30,2025-01-02
+ORD-10737,Mocha,Large,Maya,Quezon City,Cashier,Regular,4,186.39,1747.57,2026-04-10,2026-04-10
+ORD-10738,Latte,Large,Cash,Pasig,Manager,Office Worker,2,150.64,643.65,2024-08-10,2024-08-12
+ORD-10739,Macchiato,Large,GCash,Makati,Barista,Office Worker,4,233.24,1674.02,2025-06-03,2025-06-05
+ORD-10740,Latte,Medium,Credit Card,Pasig,Server,Regular,3,224.58,768.47,2024-12-16,2024-12-17
+ORD-10741,Mocha,Small,Credit Card,Taguig,Cashier,Student,5,206.34,126.65,2025-01-04,2025-01-04
+ORD-10742,Macchiato,Medium,GCash,Makati,Barista,Regular,9,138.66,2320.06,2024-11-08,2024-11-11
+ORD-10743,Mocha,Small,Maya,Makati,Server,Student,4,142.97,2121.48,2025-03-11,2025-03-15
+ORD-10744,Macchiato,Large,GCash,Manila,Barista,Student,7,242.42,715.16,2025-10-13,2025-10-17
+ORD-10745,Espresso,Small,Cash,Quezon City,Server,Office Worker,10,255.53,145.72,2025-04-25,2025-04-28
+ORD-10746,Cold Brew,Small,Credit Card,Makati,Server,Tourist,8,115.52,2515.5,2024-07-28,2024-07-30
+ORD-10747,Cappuccino,Medium,Cash,Quezon City,Server,Student,4,148.83,1866.11,2025-10-08,2025-10-09
+ORD-10748,Cappuccino,Small,Cash,Quezon City,Manager,Tourist,3,245.69,673.39,2026-03-13,2026-03-17
+ORD-10749,Mocha,Small,GCash,Makati,Barista,Regular,5,237.76,2633.21,2024-06-26,2024-07-01
+ORD-10750,Latte,Small,Maya,Makati,Manager,Tourist,10,221.84,2759.61,2025-12-20,2025-12-24
+ORD-10751,Macchiato,Medium,Credit Card,Quezon City,Cashier,Regular,10,172.37,547.93,2024-12-20,2024-12-25
+ORD-10752,Espresso,Large,Credit Card,Manila,Barista,Office Worker,6,296.58,653.19,2025-12-03,2025-12-08
+ORD-10753,Cold Brew,Small,GCash,Pasig,Manager,Tourist,7,159.03,2234.39,2026-04-07,2026-04-10
+ORD-10754,Mocha,Small,Credit Card,Pasig,Manager,Tourist,9,161.88,1326.91,2024-12-25,2024-12-30
+ORD-10755,Mocha,Small,Credit Card,Taguig,Cashier,Regular,7,123.06,1275.05,2026-04-27,2026-04-30
+ORD-10756,Mocha,Large,Credit Card,Makati,Manager,Tourist,8,159.93,1279.41,2024-06-03,2024-06-07
+ORD-10757,Cappuccino,Large,GCash,Manila,Barista,Regular,9,222.83,461.08,2024-09-27,2024-09-27
+ORD-10758,Americano,Large,GCash,Taguig,Cashier,Office Worker,9,289.66,1956.79,2024-07-16,2024-07-19
+ORD-10759,Mocha,Large,Maya,Quezon City,Manager,Student,6,138.21,680.3,2024-12-26,2024-12-29
+ORD-10760,Latte,Small,Cash,Pasig,Manager,Tourist,8,262.06,2490.33,2025-01-14,2025-01-18
+ORD-10761,Cappuccino,Small,GCash,Taguig,Cashier,Office Worker,10,91.43,1339.07,2025-12-03,2025-12-05
+ORD-10762,Mocha,Medium,Credit Card,Makati,Barista,Office Worker,5,105.95,293.56,2025-01-16,2025-01-20
+ORD-10763,Cold Brew,Small,GCash,Quezon City,Barista,Tourist,4,117.73,396.18,2024-08-14,2024-08-16
+ORD-10764,Mocha,Large,Maya,Makati,Server,Tourist,4,80.5,1791.72,2024-12-11,2024-12-11
+ORD-10765,Macchiato,Small,GCash,Quezon City,Server,Office Worker,3,182.21,412.32,2024-05-13,2024-05-16
+ORD-10766,Americano,Medium,Maya,Quezon City,Cashier,Office Worker,5,290.45,2861.55,2025-06-12,2025-06-13
+ORD-10767,Espresso,Small,Cash,Quezon City,Manager,Student,8,177.19,2615.56,2024-10-03,2024-10-03
+ORD-10768,Macchiato,Small,Maya,Pasig,Server,Regular,4,269.23,1188.21,2025-11-27,2025-11-28
+ORD-10769,Mocha,Small,Cash,Makati,Barista,Regular,7,211.9,356.46,2024-10-27,2024-11-01
+ORD-10770,Americano,Large,Maya,Makati,Server,Regular,9,261.25,692.35,2024-12-12,2024-12-17
+ORD-10771,Cold Brew,Small,Cash,Makati,Manager,Tourist,5,203.32,536.06,2025-12-22,2025-12-22
+ORD-10772,Cold Brew,Large,Credit Card,Pasig,Server,Student,4,232.59,2364.01,2025-08-17,2025-08-17
+ORD-10773,Latte,Medium,Credit Card,Manila,Manager,Regular,6,106.44,339.94,2026-01-04,2026-01-08
+ORD-10774,Mocha,Medium,Maya,Pasig,Cashier,Student,9,214.26,909.13,2025-05-18,2025-05-20
+ORD-10775,Cold Brew,Small,GCash,Quezon City,Cashier,Tourist,5,257.69,1708.16,2025-02-04,2025-02-08
+ORD-10776,Cold Brew,Large,Maya,Taguig,Server,Regular,1,294.58,2424.06,2024-09-07,2024-09-08
+ORD-10777,Cold Brew,Medium,Credit Card,Taguig,Server,Office Worker,2,106.76,1696.39,2025-02-23,2025-02-28
+ORD-10778,Americano,Small,Credit Card,Taguig,Server,Regular,7,90.46,1758.19,2025-02-10,2025-02-13
+ORD-10779,Espresso,Large,Cash,Quezon City,Manager,Office Worker,1,101.0,382.13,2025-07-29,2025-07-31
+ORD-10780,Mocha,Medium,GCash,Taguig,Cashier,Office Worker,5,147.85,2842.81,2026-01-18,2026-01-18
+ORD-10781,Mocha,Medium,Maya,Manila,Barista,Regular,2,254.84,267.91,2025-05-31,2025-06-01
+ORD-10782,Cappuccino,Small,Maya,Pasig,Server,Student,5,271.65,2927.72,2025-12-11,2025-12-16
+ORD-10783,Espresso,Medium,Credit Card,Pasig,Cashier,Tourist,5,255.14,2737.53,2025-02-04,2025-02-07
+ORD-10784,Mocha,Medium,Credit Card,Pasig,Barista,Office Worker,10,251.84,339.41,2025-09-25,2025-09-25
+ORD-10785,Macchiato,Small,Cash,Taguig,Barista,Office Worker,5,250.49,1392.34,2025-08-29,2025-09-01
+ORD-10786,Macchiato,Large,Credit Card,Manila,Manager,Tourist,4,94.26,873.3,2024-08-22,2024-08-27
+ORD-10787,Cold Brew,Large,Cash,Quezon City,Cashier,Office Worker,4,274.8,2079.42,2025-02-02,2025-02-03
+ORD-10788,Espresso,Large,Cash,Taguig,Barista,Regular,4,176.69,534.09,2025-09-30,2025-09-30
+ORD-10789,Mocha,Medium,GCash,Taguig,Manager,Student,2,287.55,2435.77,2026-04-24,2026-04-25
+ORD-10790,Americano,Medium,Cash,Taguig,Barista,Regular,8,283.51,2237.3,2024-07-14,2024-07-14
+ORD-10791,Cappuccino,Small,Cash,Pasig,Server,Regular,5,109.16,2606.63,2025-10-20,2025-10-20
+ORD-10792,Mocha,Small,Cash,Quezon City,Server,Regular,9,193.58,1549.07,2025-03-08,2025-03-09
+ORD-10793,Latte,Small,Cash,Taguig,Barista,Student,4,127.38,2162.59,2024-11-26,2024-12-01
+ORD-10794,Americano,Small,GCash,Makati,Manager,Office Worker,2,218.28,2460.21,2025-07-03,2025-07-08
+ORD-10795,Cappuccino,Medium,Credit Card,Pasig,Cashier,Office Worker,5,142.86,144.88,2025-05-16,2025-05-19
+ORD-10796,Americano,Small,Cash,Quezon City,Barista,Student,9,151.51,978.1,2025-12-28,2025-12-29
+ORD-10797,Macchiato,Medium,Maya,Manila,Manager,Regular,8,182.73,2970.96,2025-07-12,2025-07-13
+ORD-10798,Macchiato,Small,Credit Card,Quezon City,Barista,Office Worker,10,133.41,654.53,2024-05-09,2024-05-14
+ORD-10799,Macchiato,Large,GCash,Manila,Manager,Office Worker,3,137.8,1508.43,2025-03-16,2025-03-18
+ORD-10800,Macchiato,Medium,Cash,Taguig,Manager,Student,7,211.14,1863.3,2024-11-20,2024-11-20
+ORD-10801,Espresso,Small,Cash,Makati,Server,Regular,2,261.84,2460.06,2025-01-18,2025-01-22
+ORD-10802,Cappuccino,Small,Maya,Manila,Cashier,Office Worker,9,186.33,146.29,2025-09-18,2025-09-23
+ORD-10803,Cold Brew,Small,GCash,Taguig,Barista,Student,6,284.88,2590.61,2026-01-05,2026-01-06
+ORD-10804,Cold Brew,Medium,Credit Card,Taguig,Server,Tourist,2,104.98,285.49,2025-02-21,2025-02-24
+ORD-10805,Mocha,Medium,Cash,Manila,Cashier,Regular,2,290.08,393.13,2026-03-19,2026-03-19
+ORD-10806,Latte,Large,Maya,Manila,Manager,Tourist,7,142.17,1703.11,2025-08-14,2025-08-15
+ORD-10807,Cold Brew,Large,GCash,Quezon City,Barista,Office Worker,3,165.97,163.5,2024-09-28,2024-10-02
+ORD-10808,Latte,Large,GCash,Taguig,Barista,Tourist,1,182.38,2708.41,2025-08-16,2025-08-18
+ORD-10809,Macchiato,Medium,Credit Card,Pasig,Manager,Student,5,170.21,342.92,2025-04-08,2025-04-09
+ORD-10810,Mocha,Medium,Credit Card,Taguig,Cashier,Office Worker,2,183.89,1645.03,2025-01-01,2025-01-02
+ORD-10811,Cappuccino,Small,Cash,Manila,Server,Regular,5,213.49,2795.07,2024-09-14,2024-09-19
+ORD-10812,Mocha,Small,GCash,Manila,Barista,Regular,10,175.44,2223.01,2025-01-26,2025-01-29
+ORD-10813,Espresso,Small,Cash,Makati,Barista,Student,4,190.69,202.53,2024-10-27,2024-10-28
+ORD-10814,Macchiato,Large,Cash,Makati,Manager,Office Worker,6,232.7,776.4,2026-03-02,2026-03-02
+ORD-10815,Mocha,Small,Maya,Taguig,Manager,Regular,8,230.73,145.21,2024-12-20,2024-12-25
+ORD-10816,Latte,Small,Credit Card,Pasig,Cashier,Office Worker,6,212.4,1806.7,2025-07-25,2025-07-29
+ORD-10817,Macchiato,Medium,GCash,Taguig,Manager,Office Worker,8,164.28,1856.06,2026-03-10,2026-03-14
+ORD-10818,Latte,Medium,GCash,Manila,Manager,Student,9,139.33,1459.03,2024-05-30,2024-05-30
+ORD-10819,Mocha,Large,Credit Card,Pasig,Barista,Regular,9,157.94,1159.24,2026-03-09,2026-03-10
+ORD-10820,Cappuccino,Medium,Maya,Pasig,Cashier,Tourist,4,160.39,813.9,2026-01-29,2026-02-01
+ORD-10821,Cappuccino,Small,Maya,Quezon City,Server,Tourist,6,287.61,1267.83,2025-01-04,2025-01-07
+ORD-10822,Macchiato,Large,Cash,Manila,Server,Tourist,4,268.28,1472.16,2025-01-24,2025-01-27
+ORD-10823,Mocha,Medium,Credit Card,Taguig,Barista,Tourist,8,132.24,1220.78,2026-02-04,2026-02-06
+ORD-10824,Cold Brew,Small,Cash,Pasig,Barista,Student,5,292.12,206.35,2026-04-01,2026-04-02
+ORD-10825,Macchiato,Medium,GCash,Taguig,Server,Regular,3,140.15,101.89,2025-03-14,2025-03-18
+ORD-10826,Espresso,Large,Credit Card,Makati,Manager,Office Worker,4,151.9,1713.72,2025-02-13,2025-02-18
+ORD-10827,Cappuccino,Large,Credit Card,Taguig,Barista,Office Worker,7,123.09,2154.46,2025-05-10,2025-05-15
+ORD-10828,Mocha,Medium,GCash,Quezon City,Server,Regular,7,211.44,1422.55,2025-05-19,2025-05-19
+ORD-10829,Americano,Small,GCash,Taguig,Barista,Student,8,248.23,1167.07,2025-12-17,2025-12-20
+ORD-10830,Latte,Medium,Credit Card,Quezon City,Server,Office Worker,10,81.31,1382.11,2025-12-28,2025-12-29
+ORD-10831,Espresso,Large,GCash,Taguig,Manager,Regular,1,180.53,2245.72,2024-11-26,2024-11-28
+ORD-10832,Americano,Medium,GCash,Makati,Cashier,Tourist,4,218.73,1772.15,2024-07-01,2024-07-05
+ORD-10833,Espresso,Small,Maya,Pasig,Cashier,Student,8,160.51,1666.19,2026-03-12,2026-03-15
+ORD-10834,Cold Brew,Small,Maya,Taguig,Cashier,Office Worker,10,210.05,263.47,2025-11-14,2025-11-14
+ORD-10835,Espresso,Small,GCash,Manila,Server,Student,7,208.86,259.63,2025-04-22,2025-04-22
+ORD-10836,Americano,Small,Cash,Taguig,Server,Tourist,4,297.75,2025.45,2024-10-14,2024-10-14
+ORD-10837,Espresso,Medium,Cash,Manila,Manager,Tourist,7,207.55,2223.64,2025-12-26,2025-12-26
+ORD-10838,Cold Brew,Small,Maya,Taguig,Manager,Office Worker,8,215.32,2096.16,2025-09-08,2025-09-08
+ORD-10839,Mocha,Large,Cash,Pasig,Barista,Student,5,85.57,1207.6,2026-02-10,2026-02-14
+ORD-10840,Espresso,Medium,GCash,Pasig,Manager,Office Worker,6,82.38,2879.83,2025-02-20,2025-02-24
+ORD-10841,Cold Brew,Large,Cash,Makati,Server,Tourist,4,241.85,1916.72,2025-02-10,2025-02-11
+ORD-10842,Mocha,Small,Cash,Pasig,Server,Student,1,181.11,624.13,2024-11-03,2024-11-07
+ORD-10843,Cold Brew,Medium,Cash,Quezon City,Barista,Tourist,4,176.04,1925.45,2024-09-26,2024-09-29
+ORD-10844,Cappuccino,Medium,Cash,Quezon City,Cashier,Office Worker,4,122.19,2325.05,2025-03-18,2025-03-20
+ORD-10845,Espresso,Large,Credit Card,Manila,Barista,Regular,2,293.43,2139.77,2026-03-21,2026-03-24
+ORD-10846,Americano,Large,GCash,Pasig,Manager,Student,7,138.6,1406.46,2026-03-22,2026-03-22
+ORD-10847,Cappuccino,Small,Maya,Makati,Barista,Regular,10,229.42,830.75,2024-12-10,2024-12-15
+ORD-10848,Mocha,Medium,Credit Card,Makati,Barista,Regular,8,128.43,658.41,2025-03-06,2025-03-06
+ORD-10849,Cappuccino,Medium,Cash,Pasig,Cashier,Regular,10,141.4,1134.6,2025-02-04,2025-02-05
+ORD-10850,Latte,Large,GCash,Manila,Cashier,Student,5,161.8,619.63,2025-04-27,2025-04-29
+ORD-10851,Macchiato,Large,Cash,Quezon City,Cashier,Student,4,186.49,2237.31,2024-11-01,2024-11-02
+ORD-10852,Macchiato,Large,Maya,Makati,Server,Regular,9,173.41,903.65,2026-03-14,2026-03-15
+ORD-10853,Latte,Large,Cash,Makati,Cashier,Tourist,3,248.43,2619.52,2024-11-24,2024-11-29
+ORD-10854,Latte,Small,Maya,Taguig,Barista,Office Worker,4,85.16,2645.27,2025-12-23,2025-12-28
+ORD-10855,Mocha,Medium,Cash,Taguig,Cashier,Office Worker,10,137.76,720.4,2025-03-04,2025-03-06
+ORD-10856,Mocha,Small,Maya,Taguig,Barista,Tourist,9,298.98,2818.22,2025-08-02,2025-08-02
+ORD-10857,Mocha,Medium,Credit Card,Manila,Cashier,Student,2,232.41,2410.28,2025-10-21,2025-10-25
+ORD-10858,Macchiato,Medium,Cash,Manila,Cashier,Office Worker,8,232.84,642.4,2024-08-17,2024-08-19
+ORD-10859,Cold Brew,Medium,Maya,Makati,Manager,Office Worker,10,257.78,2689.97,2025-04-26,2025-05-01
+ORD-10860,Mocha,Small,GCash,Quezon City,Cashier,Student,9,140.44,2408.54,2025-12-20,2025-12-20
+ORD-10861,Latte,Small,Maya,Manila,Cashier,Student,9,245.76,1096.38,2025-04-04,2025-04-09
+ORD-10862,Mocha,Small,Maya,Pasig,Server,Regular,4,268.29,2096.18,2025-10-16,2025-10-21
+ORD-10863,Cold Brew,Large,Maya,Manila,Cashier,Student,6,143.22,817.07,2025-09-07,2025-09-12
+ORD-10864,Cold Brew,Large,Maya,Taguig,Server,Office Worker,7,93.66,477.39,2024-12-15,2024-12-20
+ORD-10865,Espresso,Small,Maya,Quezon City,Barista,Student,1,267.8,2490.38,2025-12-13,2025-12-18
+ORD-10866,Americano,Small,Credit Card,Pasig,Cashier,Tourist,7,253.25,1782.17,2025-01-20,2025-01-22
+ORD-10867,Cappuccino,Small,Cash,Quezon City,Manager,Office Worker,3,177.63,1253.3,2025-03-17,2025-03-17
+ORD-10868,Espresso,Medium,Maya,Manila,Cashier,Regular,2,117.13,117.18,2026-04-20,2026-04-22
+ORD-10869,Cold Brew,Medium,GCash,Manila,Barista,Tourist,1,212.15,486.71,2026-05-06,2026-05-09
+ORD-10870,Macchiato,Large,Cash,Taguig,Manager,Tourist,9,84.96,876.35,2024-06-22,2024-06-24
+ORD-10871,Mocha,Medium,Maya,Manila,Manager,Student,3,204.85,370.18,2025-04-13,2025-04-17
+ORD-10872,Latte,Medium,Cash,Pasig,Server,Student,7,184.47,1152.8,2025-02-09,2025-02-11
+ORD-10873,Macchiato,Large,Credit Card,Makati,Barista,Student,7,238.02,416.85,2024-07-29,2024-08-02
+ORD-10874,Americano,Small,Credit Card,Manila,Barista,Student,9,207.54,1979.86,2025-07-22,2025-07-22
+ORD-10875,Mocha,Large,Credit Card,Pasig,Manager,Office Worker,8,94.81,2003.84,2024-12-22,2024-12-27
+ORD-10876,Americano,Large,GCash,Taguig,Manager,Tourist,9,101.87,178.06,2024-05-25,2024-05-29
+ORD-10877,Latte,Large,GCash,Makati,Barista,Student,6,107.06,579.02,2025-10-28,2025-11-02
+ORD-10878,Cappuccino,Small,GCash,Manila,Cashier,Student,3,145.82,2811.63,2025-11-09,2025-11-13
+ORD-10879,Latte,Large,GCash,Quezon City,Cashier,Student,6,205.81,610.6,2025-09-18,2025-09-19
+ORD-10880,Macchiato,Medium,Maya,Taguig,Server,Student,9,161.11,153.78,2025-04-20,2025-04-22
+ORD-10881,Macchiato,Small,Maya,Manila,Manager,Office Worker,3,141.86,153.33,2024-08-05,2024-08-10
+ORD-10882,Macchiato,Medium,Maya,Quezon City,Barista,Tourist,5,117.41,2133.27,2025-06-13,2025-06-15
+ORD-10883,Macchiato,Medium,Cash,Quezon City,Barista,Office Worker,1,161.4,1499.23,2024-12-24,2024-12-28
+ORD-10884,Mocha,Large,Cash,Makati,Server,Office Worker,3,213.99,1787.77,2025-11-21,2025-11-22
+ORD-10885,Espresso,Medium,Cash,Quezon City,Barista,Student,5,103.41,1379.18,2024-06-19,2024-06-23
+ORD-10886,Latte,Medium,Cash,Pasig,Manager,Student,4,138.27,254.19,2024-10-13,2024-10-14
+ORD-10887,Espresso,Small,Credit Card,Pasig,Cashier,Regular,3,148.21,549.64,2025-03-04,2025-03-09
+ORD-10888,Mocha,Large,GCash,Manila,Manager,Office Worker,10,162.95,2669.57,2024-12-16,2024-12-19
+ORD-10889,Mocha,Medium,Cash,Makati,Cashier,Tourist,4,178.67,1160.74,2024-07-24,2024-07-24
+ORD-10890,Mocha,Medium,Maya,Pasig,Manager,Tourist,8,158.93,2180.04,2024-08-11,2024-08-11
+ORD-10891,Cold Brew,Medium,GCash,Quezon City,Barista,Student,4,164.13,2135.53,2024-10-31,2024-11-02
+ORD-10892,Espresso,Medium,Maya,Taguig,Manager,Regular,10,130.74,2870.95,2025-11-28,2025-11-30
+ORD-10893,Latte,Large,Cash,Quezon City,Server,Office Worker,8,162.86,443.57,2025-12-10,2025-12-11
+ORD-10894,Americano,Small,Cash,Taguig,Barista,Regular,8,146.38,2716.12,2024-07-28,2024-07-29
+ORD-10895,Cold Brew,Medium,Credit Card,Taguig,Manager,Tourist,7,117.12,241.49,2025-08-27,2025-08-27
+ORD-10896,Macchiato,Small,Credit Card,Manila,Server,Tourist,10,146.03,2254.24,2025-09-25,2025-09-29
+ORD-10897,Latte,Small,Credit Card,Pasig,Barista,Tourist,3,104.67,198.77,2024-11-25,2024-11-30
+ORD-10898,Cappuccino,Small,Maya,Manila,Manager,Student,10,210.64,1307.33,2024-06-02,2024-06-06
+ORD-10899,Latte,Medium,Maya,Makati,Server,Office Worker,3,298.55,912.7,2024-06-22,2024-06-26
+ORD-10900,Americano,Medium,Maya,Pasig,Manager,Student,9,237.76,2282.42,2025-02-02,2025-02-06
+ORD-10901,Americano,Medium,Cash,Makati,Barista,Student,5,235.03,2284.16,2025-05-05,2025-05-07
+ORD-10902,Espresso,Medium,Cash,Taguig,Cashier,Regular,6,278.33,688.29,2025-08-19,2025-08-23
+ORD-10903,Cold Brew,Large,Cash,Pasig,Manager,Student,3,219.18,2456.12,2025-07-17,2025-07-22
+ORD-10904,Espresso,Small,Maya,Manila,Manager,Tourist,3,137.19,1206.71,2024-07-25,2024-07-28
+ORD-10905,Macchiato,Large,GCash,Taguig,Server,Student,3,281.79,2952.26,2025-10-24,2025-10-27
+ORD-10906,Mocha,Small,Credit Card,Quezon City,Barista,Regular,2,200.11,1379.53,2024-05-17,2024-05-22
+ORD-10907,Cappuccino,Medium,Cash,Taguig,Cashier,Regular,9,254.88,1305.52,2025-06-23,2025-06-25
+ORD-10908,Mocha,Large,Maya,Manila,Server,Student,4,135.28,1703.31,2024-05-28,2024-05-28
+ORD-10909,Macchiato,Large,Maya,Manila,Server,Student,10,227.71,1221.07,2026-01-07,2026-01-09
+ORD-10910,Cold Brew,Small,Credit Card,Quezon City,Server,Regular,5,208.56,2025.87,2025-05-09,2025-05-11
+ORD-10911,Cold Brew,Large,GCash,Pasig,Server,Office Worker,5,137.36,796.23,2025-03-19,2025-03-22
+ORD-10912,Latte,Small,Cash,Pasig,Barista,Office Worker,9,289.04,2601.36,2025-10-10,2025-10-13
+ORD-10913,Cappuccino,Small,GCash,Quezon City,Server,Tourist,3,145.28,2394.81,2025-10-27,2025-10-28
+ORD-10914,Latte,Large,Maya,Quezon City,Barista,Student,7,173.51,2640.91,2025-03-23,2025-03-25
+ORD-10915,Cappuccino,Large,GCash,Taguig,Server,Regular,1,146.8,303.61,2026-04-27,2026-04-27
+ORD-10916,Cold Brew,Small,Maya,Makati,Barista,Office Worker,5,182.19,1853.41,2024-08-21,2024-08-22
+ORD-10917,Cappuccino,Large,Credit Card,Quezon City,Server,Office Worker,8,111.04,1334.42,2026-01-14,2026-01-15
+ORD-10918,Cold Brew,Small,Cash,Manila,Server,Tourist,1,129.44,1703.59,2025-07-29,2025-08-01
+ORD-10919,Americano,Small,Credit Card,Makati,Manager,Regular,8,250.35,1192.22,2024-12-23,2024-12-27
+ORD-10920,Cappuccino,Small,GCash,Pasig,Cashier,Office Worker,3,93.96,373.57,2025-12-05,2025-12-07
+ORD-10921,Cold Brew,Large,Credit Card,Taguig,Barista,Regular,5,277.34,344.31,2024-10-06,2024-10-09
+ORD-10922,Espresso,Medium,Cash,Pasig,Barista,Regular,5,255.48,1463.77,2024-12-27,2024-12-29
+ORD-10923,Espresso,Large,Cash,Taguig,Cashier,Office Worker,5,137.84,334.83,2025-12-27,2025-12-28
+ORD-10924,Latte,Large,Maya,Taguig,Cashier,Regular,9,222.83,1145.41,2025-12-24,2025-12-29
+ORD-10925,Cappuccino,Large,Credit Card,Manila,Server,Regular,1,186.94,1270.51,2025-10-24,2025-10-26
+ORD-10926,Cappuccino,Medium,Maya,Quezon City,Barista,Tourist,9,149.94,1260.67,2025-05-17,2025-05-20
+ORD-10927,Macchiato,Small,Cash,Quezon City,Barista,Regular,6,89.51,2969.28,2024-06-08,2024-06-09
+ORD-10928,Espresso,Large,GCash,Quezon City,Manager,Tourist,3,296.33,1682.86,2024-11-14,2024-11-19
+ORD-10929,Americano,Large,Credit Card,Manila,Barista,Regular,7,127.77,2124.27,2024-05-31,2024-06-02
+ORD-10930,Latte,Large,GCash,Makati,Server,Student,4,139.02,1247.72,2025-10-17,2025-10-19
+ORD-10931,Mocha,Medium,GCash,Taguig,Barista,Tourist,4,219.52,1518.27,2024-10-06,2024-10-06
+ORD-10932,Cappuccino,Medium,Credit Card,Taguig,Barista,Office Worker,4,147.29,1895.16,2025-11-04,2025-11-06
+ORD-10933,Cold Brew,Medium,Maya,Quezon City,Manager,Student,10,173.94,1458.25,2025-09-07,2025-09-09
+ORD-10934,Cappuccino,Large,Cash,Manila,Manager,Student,4,172.65,109.76,2024-12-14,2024-12-19
+ORD-10935,Latte,Small,Credit Card,Makati,Barista,Tourist,2,200.94,840.6,2025-04-22,2025-04-22
+ORD-10936,Cold Brew,Large,Cash,Taguig,Barista,Student,4,276.36,1539.33,2025-08-20,2025-08-23
+ORD-10937,Espresso,Large,Credit Card,Makati,Cashier,Office Worker,4,158.37,441.72,2025-12-30,2026-01-02
+ORD-10938,Macchiato,Large,Credit Card,Makati,Server,Tourist,8,236.02,2348.43,2025-08-08,2025-08-13
+ORD-10939,Espresso,Small,Cash,Manila,Barista,Office Worker,5,96.43,596.83,2025-01-31,2025-02-04
+ORD-10940,Latte,Medium,Cash,Taguig,Barista,Regular,9,192.25,1458.75,2024-06-26,2024-06-29
+ORD-10941,Macchiato,Large,Credit Card,Makati,Barista,Regular,1,253.77,1828.17,2026-02-02,2026-02-04
+ORD-10942,Americano,Large,Maya,Manila,Manager,Tourist,4,216.51,2478.45,2025-05-12,2025-05-16
+ORD-10943,Espresso,Large,Cash,Pasig,Manager,Office Worker,1,105.2,2743.05,2026-03-15,2026-03-17
+ORD-10944,Latte,Small,GCash,Quezon City,Manager,Regular,2,267.55,1818.6,2025-04-17,2025-04-21
+ORD-10945,Mocha,Medium,GCash,Pasig,Manager,Office Worker,7,127.65,2823.22,2024-07-01,2024-07-03
+ORD-10946,Macchiato,Large,Credit Card,Manila,Cashier,Office Worker,9,173.22,1639.01,2024-07-05,2024-07-10
+ORD-10947,Americano,Medium,GCash,Makati,Barista,Tourist,2,243.48,2537.86,2024-08-10,2024-08-13
+ORD-10948,Americano,Medium,Credit Card,Taguig,Manager,Office Worker,3,286.47,1808.99,2026-01-24,2026-01-26
+ORD-10949,Cold Brew,Small,GCash,Quezon City,Manager,Tourist,2,111.12,1895.99,2025-12-03,2025-12-04
+ORD-10950,Cold Brew,Small,GCash,Manila,Manager,Office Worker,6,133.67,997.55,2025-04-09,2025-04-12
+ORD-10951,Mocha,Medium,Maya,Taguig,Cashier,Tourist,9,152.51,1081.84,2025-09-02,2025-09-06
+ORD-10952,Latte,Medium,Cash,Manila,Server,Student,9,89.4,1661.87,2025-11-27,2025-11-30
+ORD-10953,Macchiato,Small,GCash,Pasig,Manager,Regular,7,126.39,1749.49,2024-11-23,2024-11-25
+ORD-10954,Cappuccino,Medium,Cash,Quezon City,Server,Regular,10,266.53,1735.57,2024-11-08,2024-11-11
+ORD-10955,Cold Brew,Medium,Cash,Taguig,Server,Student,10,121.83,531.05,2026-01-27,2026-02-01
+ORD-10956,Espresso,Medium,Maya,Quezon City,Server,Office Worker,2,243.13,173.32,2025-03-18,2025-03-22
+ORD-10957,Latte,Small,Credit Card,Pasig,Cashier,Office Worker,3,89.31,493.91,2024-12-27,2024-12-29
+ORD-10958,Latte,Medium,Credit Card,Manila,Manager,Tourist,9,91.17,2909.38,2025-10-24,2025-10-26
+ORD-10959,Mocha,Large,Cash,Quezon City,Cashier,Tourist,4,169.88,2525.87,2025-01-19,2025-01-24
+ORD-10960,Cappuccino,Large,Cash,Quezon City,Cashier,Student,3,139.98,2868.39,2024-06-22,2024-06-27
+ORD-10961,Cold Brew,Large,Credit Card,Manila,Barista,Student,8,121.94,365.83,2026-04-08,2026-04-09
+ORD-10962,Americano,Small,Maya,Makati,Barista,Regular,3,113.14,446.05,2024-10-18,2024-10-20
+ORD-10963,Cold Brew,Medium,GCash,Quezon City,Manager,Office Worker,2,196.67,832.08,2025-11-14,2025-11-18
+ORD-10964,Cappuccino,Large,Cash,Manila,Server,Student,10,114.5,1755.49,2025-09-17,2025-09-21
+ORD-10965,Latte,Large,Maya,Manila,Manager,Tourist,8,291.0,670.02,2025-02-12,2025-02-14
+ORD-10966,Cappuccino,Large,Cash,Quezon City,Server,Regular,8,221.69,2249.56,2025-03-31,2025-04-03
+ORD-10967,Mocha,Large,Cash,Quezon City,Server,Tourist,3,254.05,1042.41,2024-11-05,2024-11-07
+ORD-10968,Cold Brew,Medium,Maya,Manila,Barista,Student,5,253.71,244.96,2025-06-30,2025-07-03
+ORD-10969,Cold Brew,Large,Credit Card,Pasig,Cashier,Office Worker,5,113.58,2899.35,2024-09-07,2024-09-07
+ORD-10970,Cappuccino,Large,GCash,Manila,Server,Regular,4,118.62,1966.91,2025-08-22,2025-08-23
+ORD-10971,Cappuccino,Large,GCash,Pasig,Server,Regular,3,252.41,908.81,2026-05-05,2026-05-10
+ORD-10972,Latte,Small,Maya,Makati,Barista,Regular,3,116.38,1222.4,2025-10-19,2025-10-22
+ORD-10973,Macchiato,Medium,GCash,Manila,Server,Regular,6,153.4,238.03,2024-11-02,2024-11-07
+ORD-10974,Latte,Small,Cash,Pasig,Cashier,Tourist,8,273.18,494.15,2025-06-25,2025-06-29
+ORD-10975,Macchiato,Medium,Maya,Manila,Cashier,Tourist,8,124.0,2225.33,2025-06-13,2025-06-16
+ORD-10976,Espresso,Large,Credit Card,Manila,Manager,Regular,2,134.63,2522.54,2024-05-29,2024-05-31
+ORD-10977,Americano,Medium,Maya,Manila,Manager,Office Worker,7,149.72,2502.84,2025-04-06,2025-04-08
+ORD-10978,Cappuccino,Large,Credit Card,Makati,Barista,Tourist,7,219.71,1593.59,2025-04-23,2025-04-23
+ORD-10979,Macchiato,Large,GCash,Pasig,Cashier,Student,5,95.98,611.6,2025-11-27,2025-11-29
+ORD-10980,Espresso,Small,GCash,Pasig,Barista,Student,9,218.53,737.67,2024-12-13,2024-12-15
+ORD-10981,Macchiato,Large,Cash,Manila,Cashier,Regular,4,136.55,2480.99,2025-11-02,2025-11-02
+ORD-10982,Americano,Small,Maya,Quezon City,Server,Student,6,85.56,2252.05,2025-02-28,2025-03-04
+ORD-10983,Cappuccino,Large,Cash,Pasig,Manager,Student,7,180.22,1362.02,2025-08-09,2025-08-14
+ORD-10984,Latte,Large,GCash,Quezon City,Manager,Student,8,156.53,2412.0,2024-08-18,2024-08-22
+ORD-10985,Mocha,Medium,Cash,Makati,Cashier,Student,9,177.01,1409.99,2024-05-21,2024-05-21
+ORD-10986,Macchiato,Large,Credit Card,Makati,Cashier,Office Worker,9,172.52,1195.47,2025-10-13,2025-10-15
+ORD-10987,Macchiato,Small,GCash,Makati,Server,Tourist,2,177.35,967.65,2024-05-23,2024-05-27
+ORD-10988,Cold Brew,Small,GCash,Manila,Barista,Office Worker,4,177.81,615.05,2025-09-07,2025-09-09
+ORD-10989,Americano,Small,Credit Card,Makati,Barista,Student,1,285.45,855.21,2026-03-13,2026-03-15
+ORD-10990,Latte,Small,Cash,Makati,Barista,Student,5,192.06,489.32,2025-01-16,2025-01-20
+ORD-10991,Cappuccino,Medium,Maya,Taguig,Cashier,Office Worker,9,180.28,2188.23,2025-09-03,2025-09-04
+ORD-10992,Cappuccino,Medium,Credit Card,Taguig,Server,Office Worker,7,124.42,675.85,2025-05-19,2025-05-23
+ORD-10993,Cappuccino,Large,Cash,Quezon City,Barista,Office Worker,2,117.16,548.41,2025-12-25,2025-12-29
+ORD-10994,Latte,Large,Maya,Pasig,Barista,Tourist,4,98.84,490.0,2026-01-13,2026-01-16
+ORD-10995,Espresso,Medium,Maya,Makati,Barista,Office Worker,2,268.1,2017.06,2024-07-29,2024-08-02
+ORD-10996,Mocha,Large,Cash,Manila,Barista,Student,9,264.27,2897.69,2025-04-09,2025-04-09
+ORD-10997,Americano,Small,Cash,Quezon City,Barista,Tourist,6,121.1,288.14,2024-07-31,2024-08-05
+ORD-10998,Latte,Small,Credit Card,Makati,Server,Tourist,7,140.51,870.82,2024-12-06,2024-12-07
+ORD-10999,Mocha,Large,Maya,Taguig,Server,Office Worker,2,125.16,2479.91,2025-08-20,2025-08-22
